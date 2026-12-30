@@ -13,6 +13,7 @@ Requirements capture only. No application code has been built yet.
 - [Requirements and scope](docs/03-scope-and-requirements.md): what to build, based only on the brief and client answers.
 - [Outlook implication](docs/04-outlook-implication.md): what the shared Microsoft 365 inbox means for the agent and demo.
 - [Assumptions and open questions](docs/05-assumptions-and-open-questions.md): facts, working assumptions, unknowns, and possible remaining questions.
+- [Agent rules](AGENTS.md): approval rule and working agreement for coding agents.
 
 ## Scope guardrail
 
