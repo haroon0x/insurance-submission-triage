@@ -7,6 +7,7 @@ Owner decisions recorded after this document:
 - Business research runs against the live public web, shows verified sources only, and shows a search log with rejected near matches when nothing verifies.
 - A dev-only agent trace drawer shows the agent process for each submission, labelled as a saved demo trace and excluded from production builds. See [Dev agent trace](07-dev-agent-trace.md).
 - Read-only "Ask AI about this file" drawer in the console: questions are answered from the current file's structured context with allowlisted citations and optional allowlisted visuals (`authority_path` and `exposure_bar`). It never changes facts, checks, status, or decisions. See [Minimal console design](08-minimal-console-design.md).
+- Console visual direction: a Cal.com-style neutral theme (light gray canvas, white rounded cards, black pill actions, segmented pill tabs, floating sheets, bold titles). Deterministic visual tones stay unchanged. See [Minimal console design](08-minimal-console-design.md).
 
 ## Actors and flow
 

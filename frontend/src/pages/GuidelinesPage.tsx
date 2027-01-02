@@ -93,7 +93,7 @@ function GuideColumn({
   withinColumns?: 1 | 2;
 }) {
   return (
-    <div className="border-t border-line-strong pt-3">
+    <div className="border-t border-line pt-4">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
         <h3 className="text-small font-semibold text-ink">{title}</h3>
         <p className="text-meta text-ink-muted">{refText}</p>
@@ -122,7 +122,7 @@ function ScenarioLink({
   actionLabel: string;
 }) {
   return (
-    <div className="border-t border-line-strong pt-3">
+    <div className="border-t border-line pt-4">
       <h3 className="text-small font-semibold text-ink">{title}</h3>
       <p className="mt-1 text-meta leading-5 text-ink-muted">{description}</p>
       <div className="mt-2.5 flex flex-wrap items-center gap-2">
@@ -141,29 +141,29 @@ export function GuidelinesPage() {
   useDocumentTitle('Guidelines');
 
   return (
-    <div className="mx-auto w-full max-w-[1080px] px-4 py-6 sm:px-6 lg:px-8">
+    <div className="mx-auto w-full max-w-[1120px] px-4 py-8 sm:px-6 lg:px-8">
       <header className="max-w-[68ch]">
         <Link
           to="/queue"
-          className="press -ml-1.5 inline-flex h-8 items-center gap-1.5 rounded-control px-1.5 text-meta font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          className="press -ml-2.5 inline-flex h-9 items-center gap-1.5 rounded-full px-3 text-small font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           <ArrowLeft size={14} weight="bold" aria-hidden="true" />
           Queue
         </Link>
-        <h1 className="mt-2 text-title text-ink">Underwriting guidelines</h1>
-        <p className="mt-1.5 text-small leading-5 text-ink-muted">
+        <h1 className="mt-3 text-title font-bold text-ink">Underwriting guidelines</h1>
+        <p className="mt-2 text-body leading-6 text-ink-muted">
           Demo rules for checks, authority, and reports. All lists and thresholds are sample data.
         </p>
       </header>
 
-      <div className="mt-7 grid grid-cols-1 gap-8 lg:grid-cols-[170px_minmax(0,1fr)] lg:gap-10">
+      <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-[180px_minmax(0,1fr)] lg:gap-8">
         <nav aria-label="Guidelines sections" className="hidden lg:block">
-          <ul className="sticky top-20 flex flex-col gap-0.5">
+          <ul className="sticky top-24 flex flex-col gap-1">
             {SECTIONS.map((section) => (
               <li key={section.id}>
                 <a
                   href={`#${section.id}`}
-                  className="press block rounded-control px-2 py-1.5 text-meta font-medium text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="press block rounded-full px-3.5 py-2 text-small font-medium text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   {section.label}
                 </a>
@@ -172,7 +172,7 @@ export function GuidelinesPage() {
           </ul>
         </nav>
 
-        <div className="flex min-w-0 max-w-[720px] flex-col gap-10">
+        <div className="panel flex min-w-0 max-w-[820px] flex-col gap-12 px-6 py-8 sm:px-10 sm:py-10">
           <section id="authority" className="scroll-mt-20" aria-labelledby="authority-heading">
             <SectionHeading id="authority">Decision authority</SectionHeading>
             <p className="mt-1.5 max-w-[68ch] text-small leading-5 text-ink-muted">
@@ -184,7 +184,7 @@ export function GuidelinesPage() {
               {AUTHORITY_TIERS.map((tier) => {
                 const holder = USERS[tier.level];
                 return (
-                  <div key={tier.level} className="border-t border-line-strong pt-2.5">
+                  <div key={tier.level} className="border-t border-line pt-3.5">
                     <h3 className="text-small font-semibold text-ink">{tier.title}</h3>
                     <p className="mt-0.5 font-mono text-meta font-medium text-ink-soft tabular-nums">{tier.range}</p>
                     <p className="mt-1.5 text-meta leading-5 text-ink-soft">{tier.detail}</p>
@@ -287,7 +287,7 @@ export function GuidelinesPage() {
               Accepted lines and referral triggers. Demo assumptions, not confirmed Tarnfield appetite.
             </p>
 
-            <div className="mt-4 rounded-control border border-line bg-inset px-3.5 py-3">
+            <div className="mt-4 rounded-[12px] border border-line bg-inset px-4 py-4">
               <p className="text-small font-semibold text-ink">
                 {DEMO_GUIDE_META.title}
                 <span className="font-normal text-ink-muted">, {DEMO_GUIDE_META.edition}</span>
@@ -356,7 +356,7 @@ export function GuidelinesPage() {
               </span>
               <Link
                 to="/queue"
-                className="press inline-flex items-center gap-1 rounded-control font-medium text-accent outline-none hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="press inline-flex items-center gap-1 rounded-full px-1.5 font-medium text-accent outline-none hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 Open demo queue
                 <ArrowUpRight size={12} weight="bold" aria-hidden="true" />

@@ -125,7 +125,7 @@ function DecisionResult({ record }: { record: DecisionRecord }) {
   }
 
   const body = (
-    <div className={cn('rounded-control border px-3.5 py-3', style.box)}>
+    <div className={cn('rounded-[14px] border px-4 py-4', style.box)}>
       <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
         <div className="flex min-w-0 items-start gap-2.5">
           <Icon size={16} weight="bold" aria-hidden="true" className={cn('mt-0.5 shrink-0', style.iconColor)} />
@@ -140,7 +140,7 @@ function DecisionResult({ record }: { record: DecisionRecord }) {
       <p className="mt-2 text-meta leading-5 text-ink-soft">{summary}</p>
 
       {routed && record.routedTo ? (
-        <p className="mt-2 flex items-start gap-2 rounded-control border border-warn-line bg-panel px-3 py-2 text-meta leading-5 text-ink-soft">
+        <p className="mt-2 flex items-start gap-2 rounded-[12px] border border-warn-line bg-panel px-3 py-2 text-meta leading-5 text-ink-soft">
           <ArrowUpRight size={14} weight="bold" aria-hidden="true" className="mt-0.5 shrink-0 text-warn" />
           <span>
             <span className="font-semibold text-ink">Awaiting {AUTHORITY_LABEL[record.routedTo]}:</span>{' '}
@@ -173,7 +173,7 @@ function DecisionResult({ record }: { record: DecisionRecord }) {
         <p className="mt-0.5 whitespace-pre-wrap text-small leading-5 text-ink">{record.reason}</p>
       </div>
 
-      <div className="mt-2.5 rounded-control border border-line bg-panel px-3 py-2">
+      <div className="mt-2.5 rounded-[12px] border border-line bg-panel px-3 py-2">
         <p className="flex items-center gap-1.5 text-meta font-medium text-ink-soft">
           <ShieldCheck size={13} weight="regular" aria-hidden="true" className="shrink-0" />
           Authority check
@@ -400,7 +400,7 @@ export function DecisionPanel({ submission }: { submission: Submission }) {
 
           <form onSubmit={handleSubmit(onValid)} noValidate>
             <div className="flex flex-col gap-2.5">
-              <div className={cn('flex items-start gap-2.5 rounded-control border px-3.5 py-3', noticeStyle.box)}>
+              <div className={cn('flex items-start gap-2.5 rounded-[12px] border px-3.5 py-3', noticeStyle.box)}>
                 <NoticeIcon
                   size={15}
                   weight={evaluation.notice.tone === 'positive' ? 'fill' : 'regular'}
@@ -414,7 +414,7 @@ export function DecisionPanel({ submission }: { submission: Submission }) {
               </div>
 
               {openItems > 0 ? (
-                <div className="flex items-start gap-2.5 rounded-control border border-warn-line bg-warn-soft px-3.5 py-3">
+                <div className="flex items-start gap-2.5 rounded-[12px] border border-warn-line bg-warn-soft px-3.5 py-3">
                   <WarningCircle
                     size={15}
                     weight="fill"
@@ -460,11 +460,11 @@ export function DecisionPanel({ submission }: { submission: Submission }) {
                         <div
                           key={option.value}
                           className={cn(
-                            'rounded-control border transition-colors duration-150',
+                            'rounded-[12px] border transition-colors duration-150',
                             checked
-                              ? 'border-accent bg-accent-soft/60'
+                              ? 'border-ink bg-inset'
                               : allowed
-                                ? 'border-line-strong bg-panel'
+                                ? 'border-line bg-panel hover:border-line-strong'
                                 : 'border-line bg-inset/70',
                           )}
                         >
@@ -475,13 +475,13 @@ export function DecisionPanel({ submission }: { submission: Submission }) {
                               disabled={!allowed || submitting}
                               aria-describedby={noteId}
                               className={cn(
-                                'mt-0.5 grid size-[16px] shrink-0 place-items-center rounded-full border bg-panel outline-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent data-[state=checked]:border-accent',
+                                'mt-0.5 grid size-[16px] shrink-0 place-items-center rounded-full border bg-panel outline-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent data-[state=checked]:border-ink',
                                 allowed
-                                  ? 'border-line-strong hover:border-accent'
+                                  ? 'border-line-strong hover:border-ink'
                                   : 'cursor-not-allowed border-line-strong/70 opacity-70',
                               )}
                             >
-                              <RadioGroup.Indicator className="block size-2 rounded-full bg-accent" />
+                              <RadioGroup.Indicator className="block size-2 rounded-full bg-ink" />
                             </RadioGroup.Item>
                             <div className="min-w-0 flex-1">
                               <label
@@ -553,7 +553,7 @@ export function DecisionPanel({ submission }: { submission: Submission }) {
             {submitError ? (
               <p
                 role="alert"
-                className="mt-3 rounded-control border border-danger-line bg-danger-soft px-3 py-2.5 text-meta leading-5 text-danger"
+                className="mt-3 rounded-[12px] border border-danger-line bg-danger-soft px-3 py-2.5 text-meta leading-5 text-danger"
               >
                 {submitError}
               </p>
@@ -590,20 +590,20 @@ export function DecisionPanel({ submission }: { submission: Submission }) {
       >
         <AlertDialog.Portal>
           <AlertDialog.Overlay className="overlay" style={{ zIndex: Z_INDEX.alertOverlay }} />
-          <AlertDialog.Content className="dialog-content p-5" style={{ zIndex: Z_INDEX.alert }}>
+          <AlertDialog.Content className="dialog-content p-6" style={{ zIndex: Z_INDEX.alert }}>
             {pendingDecision ? (
               <>
                 <div className="flex items-start gap-2.5">
                   <ConfirmIcon size={18} weight="bold" aria-hidden="true" className={cn('mt-0.5 shrink-0', confirmIconColor)} />
                   <div className="min-w-0">
-                    <AlertDialog.Title className="text-lead text-ink">{confirmTitle}</AlertDialog.Title>
-                    <AlertDialog.Description className="mt-1 text-small leading-5 text-ink-soft">
+                    <AlertDialog.Title className="text-section text-ink">{confirmTitle}</AlertDialog.Title>
+                    <AlertDialog.Description className="mt-1.5 text-small leading-5 text-ink-muted">
                       {confirmBody}
                     </AlertDialog.Description>
                   </div>
                 </div>
 
-                <div className="mt-4 rounded-control border border-line bg-inset px-3 py-2.5">
+                <div className="mt-4 rounded-[12px] border border-line bg-inset px-3 py-2.5">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-meta font-medium text-ink-muted">Reason</span>
                     <span className="font-mono text-meta text-ink-muted tabular-nums">Version {nextVersion}</span>

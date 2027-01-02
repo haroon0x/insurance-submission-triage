@@ -30,7 +30,7 @@ export function AuthorityPath({ submission, embedded = false }: AuthorityPathPro
   return (
     <Panel
       aria-labelledby={headingId}
-      className={embedded ? 'rounded-[12px] px-4 py-3.5' : 'px-5 py-4'}
+      className={embedded ? 'rounded-[12px] px-4 py-4' : '@container px-5 py-5'}
     >
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
         <h2 id={headingId} className="text-lead text-ink">
@@ -41,14 +41,14 @@ export function AuthorityPath({ submission, embedded = false }: AuthorityPathPro
 
       <ol
         className={cn(
-          'mt-3 grid grid-cols-1 gap-px overflow-hidden rounded-control border border-line bg-line',
-          !embedded && 'min-[1000px]:grid-cols-4',
+          'mt-4 grid grid-cols-1 gap-px overflow-hidden rounded-[12px] border border-line bg-line',
+          !embedded && '@min-[890px]:grid-cols-4',
         )}
       >
         {path.nodes.map((node) => {
           const tone = NODE_TONE[node.tone];
           return (
-            <li key={node.id} className={cn('min-w-0 px-3 py-2.5', tone.cell)}>
+            <li key={node.id} className={cn('min-w-0 px-4 py-3', tone.cell)}>
               <span className="block text-meta text-ink-muted">{node.label}</span>
               <strong className={cn('mt-0.5 block text-small font-semibold leading-5', tone.value)}>
                 {node.value}
@@ -59,7 +59,7 @@ export function AuthorityPath({ submission, embedded = false }: AuthorityPathPro
         })}
       </ol>
 
-      <p className="mt-2.5 text-meta leading-5 text-ink-muted">{path.note}</p>
+      <p className="mt-3 text-meta leading-5 text-ink-muted">{path.note}</p>
     </Panel>
   );
 }

@@ -14,13 +14,13 @@ export function EmptyState({ icon, title, body, action, tone = 'default', classN
   return (
     <div
       className={cn(
-        'flex flex-col items-start gap-3 rounded-panel border border-dashed border-line-strong bg-panel px-5 py-6',
+        'flex flex-col items-start gap-3 rounded-panel border border-dashed border-line-strong bg-panel px-6 py-7',
         className,
       )}
     >
       <span
         className={cn(
-          'grid size-9 place-items-center rounded-control border',
+          'grid size-10 place-items-center rounded-full border',
           tone === 'positive'
             ? 'border-success-line bg-success-soft text-success'
             : 'border-line bg-inset text-ink-soft',
@@ -51,12 +51,12 @@ export function ErrorState({ icon, title, body, action, className }: ErrorStateP
     <div
       role="alert"
       className={cn(
-        'flex flex-col items-start gap-3 rounded-panel border border-danger-line bg-danger-soft px-5 py-6',
+        'flex flex-col items-start gap-3 rounded-panel border border-danger-line bg-danger-soft px-6 py-7',
         className,
       )}
     >
       <span
-        className="grid size-9 place-items-center rounded-control border border-danger-line bg-panel text-danger"
+        className="grid size-10 place-items-center rounded-full border border-danger-line bg-panel text-danger"
         aria-hidden="true"
       >
         {icon}

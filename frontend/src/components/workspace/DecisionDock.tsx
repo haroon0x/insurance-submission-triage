@@ -42,7 +42,7 @@ export function DecisionDock({ submission }: { submission: Submission }) {
       <div className="file-dock">
         <div className="file-dock-inner">
           <div className="min-w-0">
-            <p className="text-meta font-semibold uppercase tracking-[0.05em] text-ink-muted">Human decision</p>
+            <p className="text-meta font-medium text-ink-muted">Human decision</p>
             <p className="mt-0.5 text-small font-semibold text-ink">{heading}</p>
             <p className="mt-0.5 hidden text-meta leading-5 text-ink-muted sm:block">{note}</p>
           </div>

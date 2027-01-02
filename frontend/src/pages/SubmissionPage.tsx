@@ -53,7 +53,7 @@ function BackToQueueLink({ search }: { search: string }) {
   return (
     <Link
       to={{ pathname: '/queue', search }}
-      className="press inline-flex h-8 w-fit items-center gap-1.5 rounded-control px-2 text-meta font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      className="press inline-flex h-9 w-fit items-center gap-1.5 rounded-full px-3 text-meta font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     >
       <ArrowLeft size={14} weight="bold" aria-hidden="true" />
       Queue
@@ -226,7 +226,7 @@ export function SubmissionPage() {
 
   return (
     <article
-      className="flex min-h-[calc(100dvh-3rem)] flex-col"
+      className="flex min-h-[calc(100dvh-3.5rem)] flex-col"
       aria-label={`Submission workspace for ${submission.businessName}`}
     >
       <div className="file-content flex flex-1 flex-col gap-4">
@@ -236,15 +236,15 @@ export function SubmissionPage() {
               <Link
                 to={{ pathname: '/queue', search: backSearch }}
                 aria-label="Back to queue"
-                className="press -ml-1.5 grid size-8 shrink-0 place-items-center rounded-control text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent min-[1100px]:hidden"
+                className="press -ml-2 grid size-9 shrink-0 place-items-center rounded-full text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent min-[1100px]:hidden"
               >
                 <ArrowLeft size={15} weight="bold" aria-hidden="true" />
               </Link>
               <p className="min-w-0 truncate">
-                <span className="font-mono text-ink-soft">{submission.id}</span>
+                <span className="font-mono font-medium text-ink-soft">{submission.id}</span>
                 <span className="hidden sm:inline">
                   <span className="px-1.5 text-line-strong" aria-hidden="true">
-                    /
+                    &middot;
                   </span>
                   Inbox {submission.inboxMessageId}
                 </span>
@@ -253,14 +253,14 @@ export function SubmissionPage() {
             <p className="shrink-0 text-right">
               {STATUS_LABEL[status]}
               <span className="px-1.5 text-line-strong" aria-hidden="true">
-                /
+                &middot;
               </span>
               {readinessLabel}
             </p>
           </div>
 
           <div className="mt-1 flex flex-wrap items-start justify-between gap-x-3 gap-y-2.5">
-            <h1 className="min-w-0 flex-1 text-section text-ink min-[1100px]:text-title">
+            <h1 className="min-w-0 flex-1 text-section font-bold text-ink min-[1100px]:text-title">
               {submission.businessName}
             </h1>
             <AskFile key={submission.id} submission={submission} />
@@ -271,7 +271,7 @@ export function SubmissionPage() {
               <span className="font-medium text-ink">{formatCurrency(submission.insuredValue)}</span> insured value
             </span>
             <span aria-hidden="true" className="text-line-strong">
-              /
+              &middot;
             </span>
             <span>
               {routing.hasAppetiteException ? (
@@ -283,13 +283,13 @@ export function SubmissionPage() {
               )}
             </span>
             <span aria-hidden="true" className="text-line-strong">
-              /
+              &middot;
             </span>
             <span>
               {submission.broker.name}, {submission.broker.firm}
             </span>
             <span aria-hidden="true" className="text-line-strong">
-              /
+              &middot;
             </span>
             <span>{formatDateTimeWithZone(submission.receivedAt)}</span>
           </div>
@@ -304,11 +304,11 @@ export function SubmissionPage() {
           <FlagsPanel submission={submission} />
         </div>
 
-        <section id="file-details" className="mt-1 scroll-mt-14">
+        <section id="file-details" className="mt-1 scroll-mt-20">
           <div
             role="tablist"
             aria-label="File details"
-            className="flex items-center gap-1 overflow-x-auto border-b border-line [&::-webkit-scrollbar]:hidden"
+            className="inline-flex max-w-full items-center gap-1 overflow-x-auto rounded-full border border-line bg-panel p-1 shadow-[0_1px_2px_rgb(17_17_17/0.05)] [&::-webkit-scrollbar]:hidden"
           >
             {TABS.map((tab, index) => {
               const selected = tab.id === activeTab;
@@ -327,10 +327,10 @@ export function SubmissionPage() {
                   onClick={() => selectTab(tab.id)}
                   onKeyDown={(event) => onTabKeyDown(event, index)}
                   className={cn(
-                    'press -mb-px shrink-0 border-b-2 px-2.5 py-2 text-small outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent',
+                    'press h-8 shrink-0 rounded-full px-3.5 text-small outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
                     selected
-                      ? 'border-accent font-semibold text-ink'
-                      : 'border-transparent font-medium text-ink-muted hover:text-ink',
+                      ? 'bg-ink font-medium text-white'
+                      : 'font-medium text-ink-muted hover:bg-inset hover:text-ink',
                   )}
                 >
                   {tab.label}
@@ -343,7 +343,7 @@ export function SubmissionPage() {
             role="tabpanel"
             id={`panel-${activeTab}`}
             aria-labelledby={`tab-${activeTab}`}
-            className="panel mt-4 px-5 pb-5 pt-4"
+            className="panel mt-4 px-5 pb-6 pt-5 sm:px-6"
           >
             {activeTab === 'overview' ? <OverviewPanel submission={submission} /> : null}
             {activeTab === 'research' ? <BusinessContextBlock research={submission.research} /> : null}

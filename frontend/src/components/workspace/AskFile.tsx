@@ -188,7 +188,7 @@ export function AskFile({ submission }: { submission: Submission }) {
       <Dialog.Trigger asChild>
         <button
           type="button"
-          className="press inline-flex h-10 w-full shrink-0 items-center justify-center gap-2 rounded-[10px] border border-ink bg-ink px-4 text-body font-medium text-white outline-none hover:border-ink-soft hover:bg-ink-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent active:bg-ink min-[560px]:w-auto"
+          className="press inline-flex h-10 w-full shrink-0 items-center justify-center gap-2 rounded-full border border-ink bg-ink px-5 text-body font-medium text-white outline-none hover:border-ink-soft hover:bg-ink-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent active:bg-ink min-[560px]:w-auto"
         >
           <ChatCircle size={17} weight="regular" aria-hidden="true" />
           {ASK_LABEL}
@@ -221,7 +221,7 @@ export function AskFile({ submission }: { submission: Submission }) {
               <button
                 type="button"
                 aria-label={`Close ${ASK_LABEL}`}
-                className="press -mr-1.5 -mt-1 grid size-9 shrink-0 place-items-center rounded-[10px] text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="press -mr-1.5 -mt-1 grid size-9 shrink-0 place-items-center rounded-full text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <X size={17} weight="regular" aria-hidden="true" />
               </button>
@@ -287,7 +287,7 @@ export function AskFile({ submission }: { submission: Submission }) {
                             type="button"
                             onClick={() => retry(exchange.id)}
                             disabled={loading}
-                            className="press rounded-[8px] border border-line-strong bg-panel px-2.5 py-1 text-meta font-medium text-ink outline-none hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:text-ink-disabled"
+                            className="press rounded-full border border-line bg-panel px-3 py-1 text-meta font-medium text-ink outline-none hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:text-ink-disabled"
                           >
                             Retry
                           </button>

@@ -60,10 +60,10 @@ function CopyButton({ text, label }: { text: string; label: string }) {
         void handleCopy();
       }}
       aria-label={copied ? `${label} copied` : `Copy ${label}`}
-      className="press inline-flex h-7 shrink-0 items-center gap-1 rounded-control border border-line bg-panel px-2 text-[11px] font-medium text-ink-soft outline-none transition-colors hover:bg-inset hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      className="press inline-flex h-7 shrink-0 items-center gap-1 rounded-full border border-line bg-panel px-2.5 text-[11px] font-medium text-ink-soft outline-none transition-colors hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     >
       {copied ? (
-        <Check size={12} weight="bold" aria-hidden="true" className="text-accent" />
+        <Check size={12} weight="bold" aria-hidden="true" className="text-ink" />
       ) : (
         <Copy size={12} weight="regular" aria-hidden="true" />
       )}
@@ -92,7 +92,7 @@ function outputCopyText(step: AgentTraceStep): string {
 }
 
 const preClass =
-  'whitespace-pre-wrap [overflow-wrap:anywhere] rounded-control border border-line bg-page px-3 py-2.5 font-mono text-[11.5px] leading-[1.65] text-ink-soft';
+  'whitespace-pre-wrap [overflow-wrap:anywhere] rounded-[12px] border border-line bg-inset px-3 py-2.5 font-mono text-[11.5px] leading-[1.65] text-ink-soft';
 
 function MessageBlock({ message }: { message: AgentTraceMessage }) {
   const isSystem = message.role === 'system';
@@ -191,13 +191,13 @@ function StepDetail({ step }: { step: AgentTraceStep }) {
                 <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-ink-muted">
                   Raw output
                 </p>
-                <pre className="mt-1.5 whitespace-pre-wrap [overflow-wrap:anywhere] rounded-control border border-ink bg-ink px-3 py-2.5 font-mono text-[11.5px] leading-[1.65] text-white/90">
+                <pre className="mt-1.5 whitespace-pre-wrap [overflow-wrap:anywhere] rounded-[12px] border border-ink bg-ink px-3 py-2.5 font-mono text-[11.5px] leading-[1.65] text-white/90">
                   {step.rawOutput}
                 </pre>
               </div>
               <div>
                 <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-ink-muted">Parsed</p>
-                <p className="mt-1.5 rounded-control border border-line bg-page px-3 py-2.5 text-[12.5px] leading-5 text-ink-soft">
+                <p className="mt-1.5 rounded-[12px] border border-line bg-inset px-3 py-2.5 text-[12.5px] leading-5 text-ink-soft">
                   {step.result}
                 </p>
               </div>
@@ -231,17 +231,17 @@ function StepNav({
               onClick={() => onSelect(step.id)}
               aria-pressed={active}
               className={cn(
-                'press flex h-full w-full flex-col gap-1.5 rounded-control border px-3 py-2.5 text-left outline-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
+                'press flex h-full w-full flex-col gap-1.5 rounded-[12px] border px-3.5 py-3 text-left outline-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
                 active
-                  ? 'border-accent bg-accent-soft/50 '
-                  : 'border-line bg-panel hover:border-line-strong hover:bg-panel',
+                  ? 'border-ink bg-inset'
+                  : 'border-line bg-panel hover:border-line-strong',
               )}
             >
               <span className="flex w-full items-center justify-between gap-2">
                 <span
                   className={cn(
                     'font-mono text-[10.5px] leading-3 tabular-nums',
-                    active ? 'text-accent-hover' : 'text-ink-muted',
+                    active ? 'text-ink' : 'text-ink-muted',
                   )}
                 >
                   {String(index + 1).padStart(2, '0')}
@@ -287,21 +287,19 @@ function TraceDrawer({
             <div className="flex min-w-0 items-start gap-3">
               <span
                 aria-hidden="true"
-                className="grid size-9 shrink-0 place-items-center rounded-control border border-line bg-inset text-ink-soft"
+                className="grid size-10 shrink-0 place-items-center rounded-full border border-line bg-inset text-ink-soft"
               >
                 <Terminal size={18} weight="regular" />
               </span>
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
-                  <Dialog.Title className="text-[15px] font-semibold leading-6 tracking-[-0.012em] text-ink">
-                    Agent trace
-                  </Dialog.Title>
-                  <span className="inline-flex h-5 items-center rounded-control bg-ink px-1.5 font-mono text-[9px] font-medium uppercase leading-[1.35] tracking-[0.06em] text-white">
+                  <Dialog.Title className="text-section text-ink">Agent trace</Dialog.Title>
+                  <span className="inline-flex h-5 items-center rounded-full bg-ink px-2 font-mono text-[9px] font-medium uppercase leading-[1.35] tracking-[0.06em] text-white">
                     Dev only
                   </span>
                 </div>
-                <p className="mt-0.5 truncate text-[12.5px] leading-5 text-ink-muted">
-                  {submission.businessName} <span className="text-line-strong">/</span> {submission.id}
+                <p className="mt-0.5 truncate text-small leading-5 text-ink-muted">
+                  {submission.businessName} <span className="text-line-strong">&middot;</span> {submission.id}
                 </p>
               </div>
             </div>
@@ -309,7 +307,7 @@ function TraceDrawer({
               <button
                 type="button"
                 aria-label="Close agent trace"
-                className="press grid size-9 shrink-0 place-items-center rounded-control border border-transparent text-ink-soft outline-none transition-colors hover:border-line hover:bg-inset hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="press -mr-1.5 -mt-1 grid size-9 shrink-0 place-items-center rounded-full text-ink-muted outline-none transition-colors hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <X size={18} weight="regular" aria-hidden="true" />
               </button>
@@ -368,11 +366,11 @@ function DevAgentTracePanel({
         aria-expanded={open}
         aria-label="Open dev agent trace"
         title="Agent trace"
-        className="press inline-flex size-9 shrink-0 items-center justify-center rounded-control border border-line-strong bg-panel text-ink-soft outline-none transition-colors hover:bg-inset hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:h-10 sm:w-auto sm:justify-start sm:gap-1.5 sm:px-2.5"
+        className="press inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-line bg-panel text-ink-soft outline-none transition-colors hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:h-10 sm:w-auto sm:justify-start sm:gap-2 sm:px-3.5"
       >
         <Terminal size={15} weight="regular" aria-hidden="true" />
-        <span className="hidden text-[12px] font-medium sm:inline">Agent trace</span>
-        <span className="hidden rounded-control bg-ink px-1.5 py-0.5 font-mono text-[9px] font-medium uppercase leading-[1.35] tracking-[0.06em] text-white sm:inline">
+        <span className="hidden text-small font-medium sm:inline">Agent trace</span>
+        <span className="hidden rounded-full bg-ink px-1.5 py-0.5 font-mono text-[9px] font-medium uppercase leading-[1.35] tracking-[0.06em] text-white sm:inline">
           Dev
         </span>
       </button>

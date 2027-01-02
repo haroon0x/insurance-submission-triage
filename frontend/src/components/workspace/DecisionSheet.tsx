@@ -29,10 +29,10 @@ export function DecisionSheet({ submission, open, onOpenChange, triggerRef }: De
             triggerRef?.current?.focus();
           }}
         >
-          <header className="flex shrink-0 items-start justify-between gap-4 border-b border-line px-5 py-4">
+          <header className="flex shrink-0 items-start justify-between gap-4 border-b border-line px-5 pb-4 pt-5">
             <div className="min-w-0">
-              <Dialog.Title className="text-lead text-ink">Human decision</Dialog.Title>
-              <Dialog.Description id="decision-sheet-description" className="mt-0.5 text-meta leading-5 text-ink-muted">
+              <Dialog.Title className="text-section text-ink">Human decision</Dialog.Title>
+              <Dialog.Description id="decision-sheet-description" className="mt-1 text-small leading-5 text-ink-muted">
                 A person makes the call. The agent prepares the file and never records or suggests a decision.
               </Dialog.Description>
             </div>
@@ -40,7 +40,7 @@ export function DecisionSheet({ submission, open, onOpenChange, triggerRef }: De
               <button
                 type="button"
                 aria-label="Close decision panel"
-                className="press grid size-8 shrink-0 place-items-center rounded-control border border-line-strong bg-panel text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="press -mr-1.5 -mt-1 grid size-9 shrink-0 place-items-center rounded-full text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <X size={15} weight="regular" aria-hidden="true" />
               </button>

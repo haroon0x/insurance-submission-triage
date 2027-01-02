@@ -50,7 +50,7 @@ export function DemoDataMenu() {
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((value) => !value)}
-        className="press inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-control border border-line-strong bg-panel px-2.5 text-meta font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+        className="press inline-flex h-9 shrink-0 items-center whitespace-nowrap rounded-full border border-line bg-panel px-3.5 text-small font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       >
         Demo data
       </button>
@@ -60,9 +60,9 @@ export function DemoDataMenu() {
           id={panelId}
           role="dialog"
           aria-label="Demo data"
-          className="fixed inset-x-3 top-14 z-10 rounded-panel border border-line bg-panel p-4 shadow-pop sm:absolute sm:inset-x-auto sm:left-0 sm:top-[calc(100%+8px)] sm:w-[19rem]"
+          className="fixed inset-x-3 top-16 z-10 rounded-panel border border-line bg-panel p-5 shadow-pop sm:absolute sm:inset-x-auto sm:left-0 sm:top-[calc(100%+18px)] sm:w-[20rem]"
         >
-          <p className="text-small font-semibold text-ink">Demo data</p>
+          <p className="text-lead font-semibold text-ink">Demo data</p>
           <p className="mt-1 text-meta leading-5 text-ink-muted">
             Sample submissions, dated December 30, 2026. No real inbox, policy system, or broker email is connected.
           </p>
@@ -80,14 +80,14 @@ export function DemoDataMenu() {
             <Link
               to="/guidelines"
               onClick={() => setOpen(false)}
-              className="press inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-control px-2 text-meta font-medium text-accent outline-none hover:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              className="press inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-full px-3 text-small font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               Guidelines
             </Link>
             <button
               type="button"
               onClick={handleReset}
-              className="press inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-control border border-line-strong bg-panel px-2.5 text-meta font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              className="press inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-line bg-panel px-3 text-small font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               <ArrowCounterClockwise size={13} weight="bold" aria-hidden="true" />
               Reset demo

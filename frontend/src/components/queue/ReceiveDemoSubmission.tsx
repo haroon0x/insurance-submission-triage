@@ -77,9 +77,10 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
       <Dialog.Root open={open} onOpenChange={handleOpenChange}>
         <Dialog.Trigger asChild>
           <Button
-            variant="secondary"
-            size="sm"
-            leadingIcon={<Plus size={13} weight="bold" aria-hidden="true" />}
+            variant="primary"
+            size="md"
+            className="w-full"
+            leadingIcon={<Plus size={15} weight="bold" aria-hidden="true" />}
           >
             Receive demo submission
           </Button>
@@ -87,7 +88,7 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
         <Dialog.Portal>
           <Dialog.Overlay className="overlay" style={{ zIndex: Z_INDEX.overlay }} />
           <Dialog.Content
-            className="dialog-content max-h-[calc(100dvh-2rem)] overflow-y-auto p-5"
+            className="dialog-content max-h-[calc(100dvh-2rem)] overflow-y-auto p-6"
             style={{ zIndex: Z_INDEX.modal }}
             onEscapeKeyDown={(event) => {
               if (pending) event.preventDefault();
@@ -101,8 +102,8 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
           >
             <div className="flex items-start justify-between gap-4">
               <div className="min-w-0">
-                <Dialog.Title className="text-lead text-ink">Receive demo submission</Dialog.Title>
-                <Dialog.Description className="mt-1 text-small leading-5 text-ink-soft">
+                <Dialog.Title className="text-section text-ink">Receive demo submission</Dialog.Title>
+                <Dialog.Description className="mt-1.5 text-small leading-5 text-ink-muted">
                   Run the live triage pipeline on a demo packet and open the saved trial.
                 </Dialog.Description>
               </div>
@@ -111,7 +112,7 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
                   type="button"
                   disabled={pending}
                   aria-label="Close receive demo submission"
-                  className="press grid size-8 shrink-0 place-items-center rounded-control border border-line-strong bg-panel text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:pointer-events-none disabled:opacity-40"
+                  className="press -mr-1.5 -mt-1 grid size-9 shrink-0 place-items-center rounded-full text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:pointer-events-none disabled:opacity-40"
                 >
                   <X size={15} weight="regular" aria-hidden="true" />
                 </button>
@@ -122,13 +123,13 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
               <div
                 role="status"
                 aria-live="polite"
-                className="mt-4 rounded-control border border-line bg-inset px-4 py-4"
+                className="mt-5 rounded-[12px] border border-line bg-inset px-4 py-4"
               >
                 <div className="flex items-start gap-3">
                   <CircleNotch
                     size={18}
                     weight="bold"
-                    className="spin mt-0.5 shrink-0 text-accent"
+                    className="spin mt-0.5 shrink-0 text-ink"
                     aria-hidden="true"
                   />
                   <div className="min-w-0">
@@ -146,7 +147,7 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
                 {phase === 'error' && errorMessage ? (
                   <div
                     role="alert"
-                    className="mt-4 flex items-start gap-2.5 rounded-control border border-danger-line bg-danger-soft px-3 py-2.5"
+                    className="mt-5 flex items-start gap-2.5 rounded-[12px] border border-danger-line bg-danger-soft px-3.5 py-3"
                   >
                     <WarningCircle
                       size={16}
@@ -176,10 +177,10 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
                       <div
                         key={packet.id}
                         className={cn(
-                          'rounded-control border transition-colors duration-150',
+                          'rounded-[12px] border transition-colors duration-150',
                           checked
-                            ? 'border-accent bg-accent-soft/60'
-                            : 'border-line-strong bg-panel',
+                            ? 'border-ink bg-inset'
+                            : 'border-line bg-panel hover:border-line-strong',
                         )}
                       >
                         <div className="flex items-start gap-2.5 px-3 py-2.5">
@@ -187,9 +188,9 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
                             id={optionId}
                             value={packet.id}
                             aria-label={`${packet.id} ${packet.businessName}`}
-                            className="mt-0.5 grid size-[16px] shrink-0 place-items-center rounded-full border border-line-strong bg-panel outline-none transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent data-[state=checked]:border-accent"
+                            className="mt-0.5 grid size-[16px] shrink-0 place-items-center rounded-full border border-line-strong bg-panel outline-none transition-colors hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent data-[state=checked]:border-ink"
                           >
-                            <RadioGroup.Indicator className="block size-2 rounded-full bg-accent" />
+                            <RadioGroup.Indicator className="block size-2 rounded-full bg-ink" />
                           </RadioGroup.Item>
                           <label htmlFor={optionId} className="min-w-0 flex-1 cursor-pointer">
                             <span className="block font-mono text-meta leading-4 text-ink-muted">
@@ -207,7 +208,7 @@ export function ReceiveDemoSubmission({ className }: { className?: string }) {
               </>
             )}
 
-            <div className="mt-4 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <div className="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
               <Button
                 variant="secondary"
                 size="md"

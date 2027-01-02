@@ -21,7 +21,7 @@ What the backend covers:
 
 What the frontend covers:
 
-- minimal triage console in the Slate token system: a persistent queue list beside the selected file on desktop, and a single list or full-width file on narrow screens,
+- minimal triage console in a Cal.com-inspired neutral theme: light gray canvas, white 16 px rounded cards, black pill primary actions, segmented pill tabs, floating sheets and decision dock, and bold tight titles. A persistent queue card sits beside the selected file on desktop, and a single list or full-width file on narrow screens,
 - queue of eight fictional demo submissions, newest first, with search and status filters that keep their state in the URL,
 - submission file with header, an Authority path panel (a single hairline-divided strip for insured value, value tier, appetite result, and required authority), the agent preparation report, five fixed review checks, and flag callouts for appetite exceptions, conflicts, and open items above the tabs,
 - an exposure bar inside Overview for each location, splitting the scheduled total into building, contents, and business income with printed values and percentages,
@@ -29,7 +29,7 @@ What the frontend covers:
 - six detail tabs on every file: Overview, Research, Appetite, Documents, Broker draft, and Audit, with bulky reference detail collapsed by default (search log, rejected near matches, audit research log),
 - a preparation report composed of six trusted block types (`summary`, `extracted_facts`, `business_context`, `appetite`, `conflicts`, `open_items`), rendered by trusted components with no agent decision,
 - a live-web business research snapshot for each fictional business: no verified match, the queries run, and the rejected near matches,
-- human quote, decline, and refer decisions with authority validation, a sticky decision dock, a right-side decision sheet, and an audit record,
+- human quote, decline, and refer decisions with authority validation, a floating sticky decision dock, a floating right-side decision sheet, and an audit record,
 - demo controls under the Demo data chip in the top bar: mock connectors, reset, and a Guidelines link,
 - demo guidelines page showing the working assumptions that still need owner approval,
 - a dev-only agent trace drawer on submission pages that shows the five agent steps with prompts, tool calls, raw outputs, and parsed results.
@@ -100,7 +100,7 @@ pnpm dev
 - [Assumptions and open questions](docs/05-assumptions-and-open-questions.md): facts, working assumptions, unknowns, and possible remaining questions.
 - [Report and research design](docs/06-report-and-research-design.md): approved hybrid report and live research contract.
 - [Dev agent trace](docs/07-dev-agent-trace.md): approved dev-only agent trace view, its labels, steps, and production exclusion.
-- [Minimal console design](docs/08-minimal-console-design.md): approved triage console layout, Slate tokens, disclosure rules, copy rules, deterministic visuals, read-only Ask this file drawer, demo controls, and responsive behavior.
+- [Minimal console design](docs/08-minimal-console-design.md): approved triage console layout, Cal neutral tokens, disclosure rules, copy rules, deterministic visuals, design of the read-only Ask AI about this file drawer, demo controls, and responsive behavior.
 - [Agent rules](AGENTS.md): approval rule and working agreement for coding agents.
 
 ## Scope guardrail

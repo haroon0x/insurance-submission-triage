@@ -76,19 +76,20 @@ const MARKER_TONE: Record<QueueRow['marker']['tone'], string> = {
 
 function QueuePaneSkeleton() {
   return (
-    <div role="status" aria-live="polite">
+    <div role="status" aria-live="polite" className="panel overflow-hidden">
       <span className="sr-only">Loading submissions</span>
-      <div className="px-3 pt-3" aria-hidden="true">
-        <div className="skeleton h-8 w-full" />
+      <div className="px-4 pt-4" aria-hidden="true">
+        <div className="skeleton h-10 w-full" />
+        <div className="skeleton mt-2.5 h-10 w-full rounded-full" />
       </div>
-      <div className="flex gap-3 px-3 py-3" aria-hidden="true">
-        <div className="skeleton h-4 w-10" />
-        <div className="skeleton h-4 w-12" />
-        <div className="skeleton h-4 w-16" />
+      <div className="flex gap-1.5 px-4 py-3.5" aria-hidden="true">
+        <div className="skeleton h-7 w-14 rounded-full" />
+        <div className="skeleton h-7 w-14 rounded-full" />
+        <div className="skeleton h-7 w-16 rounded-full" />
       </div>
-      <div className="border-t border-line" aria-hidden="true">
+      <div className="border-t border-line px-2 pb-2 pt-2" aria-hidden="true">
         {[0, 1, 2, 3, 4, 5, 6].map((row) => (
-          <div key={row} className="flex h-14 items-center justify-between gap-3 border-b border-line px-3.5">
+          <div key={row} className="flex min-h-[60px] items-center justify-between gap-3 px-3 py-2.5">
             <div className="min-w-0 flex-1">
               <div className="skeleton h-3.5 w-36 max-w-full" />
               <div className="skeleton mt-1.5 h-3 w-24" />
@@ -190,9 +191,9 @@ export function QueuePane() {
 
   if (query.isError) {
     return (
-      <>
-        <ReceiveDemoSubmission className="mx-3 mt-3 flex" />
-        <div role="alert" className="m-3 rounded-panel border border-danger-line bg-danger-soft p-3">
+      <div className="panel flex flex-col gap-3 p-4">
+        <ReceiveDemoSubmission className="flex" />
+        <div role="alert" className="rounded-[12px] border border-danger-line bg-danger-soft p-3.5">
           <p className="text-small font-semibold text-ink">Mock inbox unavailable</p>
           <p className="mt-1 text-meta leading-5 text-ink-soft">
             No submissions loaded. Check the connector, then retry.{' '}
@@ -219,15 +220,15 @@ export function QueuePane() {
             </Link>
           </div>
         </div>
-      </>
+      </div>
     );
   }
 
   if (rows.length === 0) {
     return (
-      <>
-        <ReceiveDemoSubmission className="mx-3 mt-3 flex" />
-        <div className="m-3 rounded-panel border border-line bg-panel p-3">
+      <div className="panel flex flex-col gap-3 p-4">
+        <ReceiveDemoSubmission className="flex" />
+        <div className="rounded-[12px] border border-line bg-panel p-3.5">
           <p className="text-small font-semibold text-ink">No submissions in the mock inbox</p>
           <p className="mt-1 text-meta leading-5 text-ink-muted">
             No broker emails grouped for this run.
@@ -248,23 +249,23 @@ export function QueuePane() {
             </Link>
           </div>
         </div>
-      </>
+      </div>
     );
   }
 
   const visibleFilters = FILTERS.filter((filter) => filter === 'all' || counts[filter] > 0 || filter === status);
 
   return (
-    <div className="flex flex-col">
+    <div className="panel flex flex-col overflow-hidden">
       {queueRoute ? <h1 className="sr-only min-[1100px]:hidden">Submission queue</h1> : null}
 
-      <div className="px-3 pt-3">
+      <div className="px-4 pt-4">
         <div className="relative">
           <MagnifyingGlass
-            size={15}
+            size={16}
             weight="regular"
             aria-hidden="true"
-            className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-ink-muted"
+            className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-muted"
           />
           <input
             type="search"
@@ -278,7 +279,7 @@ export function QueuePane() {
             }}
             placeholder="Search business, broker, ref"
             aria-label="Search submissions"
-            className="field-input h-8 py-0 pl-8 pr-8 text-small [&::-webkit-search-cancel-button]:hidden"
+            className="field-input h-10 py-0 pl-9 pr-9 text-small [&::-webkit-search-cancel-button]:hidden"
           />
           {search ? (
             <button
@@ -289,19 +290,19 @@ export function QueuePane() {
                   next.delete('q');
                 })
               }
-              className="press absolute right-1 top-1/2 grid size-6 -translate-y-1/2 place-items-center rounded-control text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent"
+              className="press absolute right-2 top-1/2 grid size-7 -translate-y-1/2 place-items-center rounded-full text-ink-muted outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent"
             >
               <X size={12} weight="bold" aria-hidden="true" />
             </button>
           ) : null}
         </div>
-        <ReceiveDemoSubmission className="mt-2 flex" />
+        <ReceiveDemoSubmission className="mt-2.5 flex" />
       </div>
 
       <div
         role="group"
         aria-label="Filter submissions by status"
-        className="flex flex-wrap items-center gap-x-3 gap-y-1 px-3 py-2.5"
+        className="flex flex-wrap items-center gap-1.5 px-4 py-3"
       >
         {visibleFilters.map((filter) => {
           const active = filter === status;
@@ -319,12 +320,14 @@ export function QueuePane() {
                 })
               }
               className={cn(
-                'press inline-flex items-baseline gap-1 whitespace-nowrap rounded-control text-meta outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
-                active ? 'font-semibold text-accent' : 'font-medium text-ink-soft hover:text-ink',
+                'press inline-flex h-7 items-center gap-1 whitespace-nowrap rounded-full px-2.5 text-meta outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
+                active
+                  ? 'bg-ink font-medium text-white'
+                  : 'bg-inset font-medium text-ink-soft hover:bg-hover hover:text-ink',
               )}
             >
               {filter === 'all' ? 'All' : STATUS_LABEL[filter]}
-              <span className={cn('font-mono text-meta tabular-nums', active ? 'text-accent' : 'text-ink-muted')}>
+              <span className={cn('font-mono tabular-nums', active ? 'text-white/70' : 'text-ink-muted')}>
                 {count}
               </span>
             </button>
@@ -334,7 +337,7 @@ export function QueuePane() {
 
       {isFiltering ? (
         <div
-          className="flex items-center justify-between gap-2 border-t border-line px-3 py-2 text-meta text-ink-muted"
+          className="flex items-center justify-between gap-2 border-t border-line px-4 py-2.5 text-meta text-ink-muted"
           aria-live="polite"
         >
           <p>
@@ -343,7 +346,7 @@ export function QueuePane() {
           <button
             type="button"
             onClick={clearFilters}
-            className="press rounded-control font-medium text-accent outline-none hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="press rounded-full font-medium text-accent outline-none hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             Clear filters
           </button>
@@ -351,19 +354,19 @@ export function QueuePane() {
       ) : null}
 
       {filtered.length === 0 ? (
-        <div className="border-t border-line px-3 py-5">
-          <p className="text-small font-medium text-ink">No matches</p>
+        <div className="border-t border-line px-4 py-6">
+          <p className="text-small font-semibold text-ink">No matches</p>
           <p className="mt-1 text-meta leading-5 text-ink-muted">Try another status or search.</p>
           <button
             type="button"
             onClick={clearFilters}
-            className="press mt-2 inline-flex h-7 items-center rounded-control border border-line-strong bg-panel px-2.5 text-meta font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="press mt-3 inline-flex h-8 items-center rounded-full border border-line bg-panel px-3 text-meta font-medium text-ink-soft outline-none hover:bg-hover hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             Clear filters
           </button>
         </div>
       ) : (
-        <ul className="border-t border-line" aria-label="Submissions, newest received first">
+        <ul className="flex flex-col gap-0.5 border-t border-line px-2 pb-2 pt-2" aria-label="Submissions, newest received first">
           {filtered.map((row) => {
             const { submission, marker } = row;
             const active = submission.id === activeId;
@@ -373,8 +376,8 @@ export function QueuePane() {
                   to={{ pathname: `/submissions/${submission.id}`, search: rowSearch }}
                   aria-current={active ? 'page' : undefined}
                   className={cn(
-                    'press flex h-14 items-center justify-between gap-3 border-b border-l-[3px] border-line border-l-transparent px-3.5 outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent',
-                    active ? 'border-l-accent bg-selected' : 'hover:bg-hover',
+                    'press flex min-h-[60px] items-center justify-between gap-3 rounded-[12px] px-3 py-2.5 outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent',
+                    active ? 'bg-inset' : 'hover:bg-hover',
                   )}
                 >
                   <span className="min-w-0 flex-1">

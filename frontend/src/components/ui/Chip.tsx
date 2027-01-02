@@ -8,7 +8,7 @@ const TONE_CLASSES: Record<ChipTone, string> = {
   positive: 'bg-success-soft text-success border-success-line',
   attention: 'bg-warn-soft text-warn border-warn-line',
   critical: 'bg-danger-soft text-danger border-danger-line',
-  outline: 'bg-panel text-ink-soft border-line-strong',
+  outline: 'bg-panel text-ink-soft border-line',
   solid: 'bg-ink text-white border-ink',
 };
 
@@ -41,10 +41,10 @@ export function Chip({
   return (
     <span
       className={cn(
-        'inline-flex max-w-full items-center rounded-control border font-medium',
+        'inline-flex max-w-full items-center rounded-full border font-medium',
         wrap ? 'whitespace-normal' : 'whitespace-nowrap',
-        TONE_CLASSES[tone],
         wrap ? WRAP_SIZE_CLASSES[size] : SIZE_CLASSES[size],
+        TONE_CLASSES[tone],
         className,
       )}
       {...props}

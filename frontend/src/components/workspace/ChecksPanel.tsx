@@ -22,25 +22,25 @@ export function ChecksPanel({ submission }: { submission: Submission }) {
 
   return (
     <Panel aria-labelledby="checks-heading">
-      <header className="flex items-baseline justify-between gap-3 px-5 pb-1 pt-4">
+      <header className="flex items-baseline justify-between gap-3 px-5 pb-2 pt-5 sm:px-6">
         <h2 id="checks-heading" className="text-lead text-ink">
           Review checks
         </h2>
         <p className={cn('text-meta font-semibold', summaryTone)}>{summary}</p>
       </header>
 
-      <ul className="px-5 pb-2 pt-1">
+      <ul className="px-5 pb-3 pt-1 sm:px-6">
         {checks.map((check) => {
           const style = CHECK_STATE[check.state];
           return (
-            <li key={check.id} className="flex gap-2.5 border-t border-line py-2.5 first:border-t-0">
+            <li key={check.id} className="flex gap-2.5 border-t border-line py-3 first:border-t-0">
               <span aria-hidden="true" className={cn('mt-[7px] size-1.5 shrink-0 rounded-full', style.dot)} />
               <div className="min-w-0 flex-1">
                 <div className="flex items-baseline justify-between gap-3">
                   <p className="text-small font-medium text-ink">{check.label}</p>
                   <span className={cn('shrink-0 text-meta font-semibold', style.text)}>{style.label}</span>
                 </div>
-                <p className="mt-0.5 text-meta leading-4 text-ink-muted">{check.detail}</p>
+                <p className="mt-0.5 text-meta leading-5 text-ink-muted">{check.detail}</p>
               </div>
             </li>
           );

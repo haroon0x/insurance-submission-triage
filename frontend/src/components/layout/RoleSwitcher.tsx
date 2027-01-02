@@ -24,11 +24,11 @@ export function RoleSwitcher() {
       <Select.Root value={roleId} onValueChange={handleChange}>
         <Select.Trigger
           aria-label={`Acting as ${current.name}, ${current.title}. Change role`}
-          className="press flex h-9 min-w-0 max-w-[15rem] items-center gap-2 rounded-control border border-line-strong bg-panel pl-1.5 pr-2 text-left outline-none hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent data-[state=open]:bg-hover sm:max-w-none"
+          className="press flex h-10 min-w-0 max-w-[15rem] items-center gap-2 rounded-full border border-line bg-panel pl-1 pr-2.5 text-left outline-none hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent data-[state=open]:bg-hover sm:max-w-none"
         >
           <span
             aria-hidden="true"
-            className="grid size-6 shrink-0 place-items-center rounded-control bg-accent-soft font-mono text-meta font-semibold leading-none text-accent"
+            className="grid size-8 shrink-0 place-items-center rounded-full bg-ink font-mono text-meta font-semibold leading-none text-white"
           >
             {current.initials}
           </span>
@@ -62,11 +62,11 @@ export function RoleSwitcher() {
                     <Select.Item
                       key={role}
                       value={role}
-                      className={cn('select-item', selected && 'bg-accent-soft')}
+                      className={cn('select-item', selected && 'bg-inset')}
                     >
                       <span
                         aria-hidden="true"
-                        className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-control bg-inset font-mono text-meta font-medium leading-none text-ink-soft"
+                        className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-full bg-inset font-mono text-meta font-medium leading-none text-ink-soft"
                       >
                         {user.initials}
                       </span>
@@ -77,7 +77,7 @@ export function RoleSwitcher() {
                         <span className="text-meta leading-4 text-ink-soft">{user.title}</span>
                         <span className="mt-0.5 text-meta leading-[1.45] text-ink-muted">{user.authoritySummary}</span>
                       </span>
-                      <Select.ItemIndicator className="absolute right-2.5 top-2.5 text-accent">
+                      <Select.ItemIndicator className="absolute right-2.5 top-2.5 text-ink">
                         <Check size={15} weight="bold" aria-hidden="true" />
                       </Select.ItemIndicator>
                     </Select.Item>
