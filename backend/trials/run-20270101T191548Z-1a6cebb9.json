@@ -1,0 +1,603 @@
+{
+  "run_id": "run-20270101T191548Z-1a6cebb9",
+  "submission": {
+    "id": "TAR-2026-0125",
+    "inboxMessageId": "MSG-7076",
+    "subject": "Submission: Sable Palm Marine Supply, Tampa FL",
+    "businessName": "Sable Palm Marine Supply",
+    "broker": {
+      "name": "Lucia Ferrante",
+      "firm": "Ferrante Risk Partners",
+      "email": "lferrante@ferrante-risk.com",
+      "phone": "(813) 555-0147"
+    },
+    "industry": "Retail trade, non-hazardous",
+    "city": "Tampa",
+    "state": "FL",
+    "stateName": "Florida",
+    "receivedAt": "2026-12-30T10:26:00-06:00",
+    "status": "new",
+    "readiness": "ready",
+    "insuredValue": 5900000,
+    "disputedFormValue": null,
+    "locationCount": 1,
+    "headline": "Marine parts retail store and warehouse, one block from Tampa Bay",
+    "documents": [
+      {
+        "id": "TAR-2026-0125-AF",
+        "kind": "application",
+        "kindLabel": "Application form",
+        "name": "TAR-2026-0125-Application.pdf",
+        "format": "PDF",
+        "pageCount": 2,
+        "sizeLabel": "2 KB",
+        "receivedAt": "2026-12-30T10:26:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Standard application form parsed",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7076",
+          "subject": "Submission: Sable Palm Marine Supply, Tampa FL",
+          "attachmentIndex": 1,
+          "attachmentCount": 4
+        }
+      },
+      {
+        "id": "TAR-2026-0125-SCH",
+        "kind": "schedule",
+        "kindLabel": "Schedule of locations and values",
+        "name": "TAR-2026-0125-StatementOfValues.xlsx",
+        "format": "Excel",
+        "pageCount": null,
+        "sizeLabel": "5 KB",
+        "receivedAt": "2026-12-30T10:26:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Schedule of locations and values parsed (5 rows)",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7076",
+          "subject": "Submission: Sable Palm Marine Supply, Tampa FL",
+          "attachmentIndex": 2,
+          "attachmentCount": 4
+        }
+      },
+      {
+        "id": "TAR-2026-0125-CLM",
+        "kind": "claims",
+        "kindLabel": "Claims history",
+        "name": "TAR-2026-0125-LossRuns.pdf",
+        "format": "PDF",
+        "pageCount": 1,
+        "sizeLabel": "1 KB",
+        "receivedAt": "2026-12-30T10:26:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Loss runs issued Dec 9, 2026",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7076",
+          "subject": "Submission: Sable Palm Marine Supply, Tampa FL",
+          "attachmentIndex": 3,
+          "attachmentCount": 4
+        }
+      },
+      {
+        "id": "TAR-2026-0125-NOTE",
+        "kind": "cover",
+        "kindLabel": "Covering note",
+        "name": "TAR-2026-0125-CoveringNote.pdf",
+        "format": "PDF",
+        "pageCount": 1,
+        "sizeLabel": "2 KB",
+        "receivedAt": "2026-12-30T10:26:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Covering note parsed",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7076",
+          "subject": "Submission: Sable Palm Marine Supply, Tampa FL",
+          "attachmentIndex": 4,
+          "attachmentCount": 4
+        }
+      }
+    ],
+    "overview": {
+      "legalName": "Sable Palm Marine Supply, Inc.",
+      "industry": "Retail trade, non-hazardous",
+      "entityType": "S-corporation",
+      "yearFounded": 2007,
+      "annualRevenue": 9800000,
+      "employees": 41,
+      "operations": "Retail and wholesale supplier of boat maintenance parts, dockside hardware, and marine electronics. No fuel sales and no boat storage on site. The store and warehouse sit one block inland from Tampa Bay.",
+      "locations": [
+        {
+          "id": "tar-2026-0125-loc-1",
+          "label": "Location 1",
+          "address": "3902 West Kennedy Boulevard",
+          "city": "Tampa",
+          "state": "FL",
+          "zip": "33609",
+          "occupancy": "Marine supply retail store and wholesale parts warehouse",
+          "building": {
+            "construction": "Masonry, protected",
+            "stories": 1,
+            "yearBuilt": 2004,
+            "sprinklered": true,
+            "areaSqFt": 31500,
+            "roofAgeYears": 9
+          },
+          "values": {
+            "building": 3600000,
+            "contents": 1650000,
+            "businessIncome": 650000,
+            "total": 5900000
+          }
+        }
+      ],
+      "valueSource": "Application form and schedule agree (total insured value)",
+      "claims": {
+        "status": "current",
+        "issueDate": "2026-12-09",
+        "periodStart": "2021-12-01",
+        "periodEnd": "2026-11-30",
+        "yearsProvided": 5,
+        "ageDays": 21,
+        "claimCount": 1,
+        "openClaims": 0,
+        "totalIncurred": 22800,
+        "note": "Five years of loss runs, issued Dec 9, 2026. 1 claim reported, 0 open.",
+        "items": [
+          {
+            "id": "tar-2026-0125-c1",
+            "dateOfLoss": "2024-09-26",
+            "cause": "Tropical storm wind damage to storefront and signage",
+            "status": "closed",
+            "totalIncurred": 22800
+          }
+        ]
+      }
+    },
+    "missingItems": [],
+    "conflicts": [],
+    "appetite": [
+      {
+        "id": "appetite-industry",
+        "dimension": "Industry",
+        "subject": "Retail trade, non-hazardous",
+        "status": "within",
+        "finding": "Retail trade, non-hazardous is within the accepted industries list.",
+        "guideRef": {
+          "documentId": null,
+          "label": "Demo Appetite Guide (Q4 2026 demo edition)",
+          "locator": "Section 1: Industries, pp. 4-5"
+        }
+      },
+      {
+        "id": "appetite-building",
+        "dimension": "Building",
+        "subject": "Masonry, protected",
+        "status": "within",
+        "finding": "The building type is within the accepted list (Masonry, protected).",
+        "guideRef": {
+          "documentId": null,
+          "label": "Demo Appetite Guide (Q4 2026 demo edition)",
+          "locator": "Section 2: Building types, pp. 6-8"
+        }
+      },
+      {
+        "id": "appetite-state",
+        "dimension": "State",
+        "subject": "Florida",
+        "status": "exception",
+        "finding": "Florida is outside the accepted states list because of coastal wind exposure. Risks in Florida are not accepted by the guide and must be referred, whatever the insured value.",
+        "guideRef": {
+          "documentId": null,
+          "label": "Demo Appetite Guide (Q4 2026 demo edition)",
+          "locator": "Section 3: States, pp. 9-11"
+        }
+      }
+    ],
+    "report": {
+      "preparedAt": "2027-01-01T19:16:29.364462+00:00",
+      "blocks": [
+        {
+          "id": "summary",
+          "type": "summary",
+          "body": "Submission TAR-2026-0125 was received on 2026-12-30 from Lucia Ferrante of Ferrante Risk Partners for Sable Palm Marine Supply, Inc., a Tampa, Florida marine supply retailer and wholesaler. The file is ready with no open items and no conflicts. Fixed checks pass for packet receipt, current claims history, complete building details, and agreement between form and schedule; an appetite exception is present. The insured value is $5,900,000, within Underwriter authority up to $10M; the appetite exception routes to Chief Underwriting Officer authority (above $50M). The business is a 2007-founded S-corporation with $9,800,000 annual revenue and 41 employees; operations are retail and wholesale of boat maintenance parts, dockside hardware, and marine electronics, with no fuel sales or boat storage on site. The single location at 3902 West Kennedy Boulevard, Tampa, FL 33609 is a 31,500 sq ft, one-story masonry protected building built in 2004, sprinklered, roof age 9 years, with building $3,600,000, contents $1,650,000, business income $650,000, total $5,900,000. Claims history covers 2021-12-01 to 2026-11-30 with one closed claim dated 2024-09-26 for tropical storm wind damage to storefront and signage, total incurred $22,800, no open claims. Research returned no verified match for the business name or address."
+        },
+        {
+          "id": "extracted-facts",
+          "type": "extracted_facts"
+        },
+        {
+          "id": "business-context",
+          "type": "business_context"
+        },
+        {
+          "id": "appetite",
+          "type": "appetite"
+        }
+      ]
+    },
+    "research": {
+      "status": "no_verified_match",
+      "searchedAt": "2027-01-01T19:16:08.254582+00:00",
+      "provider": "TinyFish Search API",
+      "summary": "No search result matched both the business name Sable Palm Marine Supply (or its corporate form) and a Tampa anchor such as the 3902 West Kennedy Boulevard address. The results were directory pages, unrelated marine-supply businesses in Tampa, other West Kennedy Boulevard addresses, and Florida entity records containing only similar words like \"Sable Palm\" or \"Palms.\"",
+      "queries": [
+        {
+          "id": "q1",
+          "query": "\"Sable Palm Marine Supply\" Tampa FL",
+          "note": "No verified match. 8 results rejected."
+        },
+        {
+          "id": "q2",
+          "query": "\"3902 West Kennedy Boulevard\" Tampa FL 33609",
+          "note": "No verified match. 8 results rejected."
+        },
+        {
+          "id": "q3",
+          "query": "\"Sable Palm Marine Supply, Inc.\" Florida business records",
+          "note": "No verified match. 8 results rejected."
+        }
+      ],
+      "findings": [],
+      "rejected": [
+        {
+          "id": "r1",
+          "queryId": "q1",
+          "title": "Best 30 Marine Equipment Supplies in Tampa, FL with Reviews",
+          "url": "https://www.yellowpages.com/tampa-fl/marine-equipment-supplies",
+          "siteName": "www.yellowpages.com",
+          "reason": "Yellow Pages category listing for Tampa marine equipment; no Sable Palm Marine Supply name or 3902 W Kennedy address."
+        },
+        {
+          "id": "r2",
+          "queryId": "q1",
+          "title": "30 Best Local Marine Equipment Supplies in Tampa, FL",
+          "url": "https://www.superpages.com/tampa-fl/marine-equipment-supplies",
+          "siteName": "www.superpages.com",
+          "reason": "Superpages category listing; features other suppliers (e.g., First Choice Marine Supply), not the business."
+        },
+        {
+          "id": "r3",
+          "queryId": "q1",
+          "title": "TOP 10 BEST Marine Store in Tampa, FL - (2026 Guide) - Quality & Affordability - Yelp",
+          "url": "https://www.yelp.com/search?find_desc=Marine+Store&find_loc=Tampa%2C+FL",
+          "siteName": "www.yelp.com",
+          "reason": "Yelp category search page for Tampa marine stores; no match to the business name or address."
+        },
+        {
+          "id": "r4",
+          "queryId": "q1",
+          "title": "Boat Supplies, Chandleries and Marine Stores in Florida",
+          "url": "http://www.sailmiami.com/Boat_Supplies/florida.htm",
+          "siteName": "www.sailmiami.com",
+          "reason": "Statewide directory page of Florida boat supply stores; city list only, no business name match."
+        },
+        {
+          "id": "r5",
+          "queryId": "q1",
+          "title": "Marine & Offshore Supplies Inc",
+          "url": "https://boatplanet.com/pro/marine-offshore-supplies-inc",
+          "siteName": "boatplanet.com",
+          "reason": "Different company (Marine & Offshore Supplies Inc) in Tampa; name does not match."
+        },
+        {
+          "id": "r6",
+          "queryId": "q1",
+          "title": "JL Marine Systems Tampa FL, 33619",
+          "url": "https://www.manta.com/c/mmjqbz3/jl-marine-systems-inc",
+          "siteName": "www.manta.com",
+          "reason": "Different company (JL Marine Systems) on Palm River Road; no name or address match."
+        },
+        {
+          "id": "r7",
+          "queryId": "q1",
+          "title": "Best 30 Wholesale Marine Supplies in Tampa, FL with Reviews - YP.com",
+          "url": "https://www.yellowpages.com/tampa-fl/wholesale-marine-supplies",
+          "siteName": "www.yellowpages.com",
+          "reason": "Yellow Pages wholesale marine supplies category page listing other Tampa companies."
+        },
+        {
+          "id": "r8",
+          "queryId": "q1",
+          "title": "Marine & Boat Detailing Supplies in Tampa",
+          "url": "https://marinedetailsupply.com/pages/tampa-marine-boat-detailing-products",
+          "siteName": "marinedetailsupply.com",
+          "reason": "Detailing products vendor page targeting Tampa; unrelated company, no name or address match."
+        },
+        {
+          "id": "r9",
+          "queryId": "q2",
+          "title": "Tampa City Council - Meeting Transcription Detail",
+          "url": "https://apps.tampagov.net/cttv_cc_webapp/Agenda.aspx?pkey=740",
+          "siteName": "apps.tampagov.net",
+          "reason": "City Council record referencing 2006 West Kennedy Boulevard; different address and no business name."
+        },
+        {
+          "id": "r10",
+          "queryId": "q2",
+          "title": "Provider Directory",
+          "url": "https://provider.simplyhealthcareplans.com/docs/gpp/FLFL_SMH_LTC_ProviderDirectory_RegionD.pdf?v=202612242043",
+          "siteName": "provider.simplyhealthcareplans.com",
+          "reason": "Health plan provider directory listing 4830 West Kennedy Boulevard; different address and no business name."
+        },
+        {
+          "id": "r11",
+          "queryId": "q2",
+          "title": "Tampa, Florida, Tampa Real Estate, Real Estate In Tampa, Florida, Tampa Florida Page 1",
+          "url": "https://justtampabay.com/real_estate",
+          "siteName": "justtampabay.com",
+          "reason": "Real estate directory listing 101 and 4100 West Kennedy Boulevard businesses; no Sable Palm Marine Supply."
+        },
+        {
+          "id": "r12",
+          "queryId": "q2",
+          "title": "Campaign Contributions",
+          "url": "https://dos.elections.myflorida.com/cgi-bin/TreFin.exe?account=84315&query=Submit%20Query%20Now&queryfor=1&queryorder=AMT&queryoutput=1&seqnum=0",
+          "siteName": "dos.elections.myflorida.com",
+          "reason": "Campaign contribution record for a West De Leon Street address; unrelated."
+        },
+        {
+          "id": "r13",
+          "queryId": "q2",
+          "title": "zenodo.org/records/6726506/files/Tampa_Final_2022-06-18.csv",
+          "url": "https://zenodo.org/records/6726506/files/Tampa_Final_2022-06-18.csv",
+          "siteName": "zenodo.org",
+          "reason": "Tree dataset record for 3707 W Cleveland St; different address and no business name."
+        },
+        {
+          "id": "r14",
+          "queryId": "q2",
+          "title": "Active business entities in Tampa, FL",
+          "url": "https://city-data.com/business-entities/Tampa-FL-Y.html",
+          "siteName": "city-data.com",
+          "reason": "Business entity list entry for 3636 West Kennedy Boulevard (YDZDQ, LLC); different address and name."
+        },
+        {
+          "id": "r15",
+          "queryId": "q2",
+          "title": "3902 West North A Street, Tampa FL 33609 (Palma Ceia) \u2014 1 Units, Zoning 00",
+          "url": "https://cleanwhale.us/buildings/tampa/west-north-a-street/3902",
+          "siteName": "cleanwhale.us",
+          "reason": "Near match only: 3902 West North A Street, a different street from 3902 West Kennedy Boulevard; no business name."
+        },
+        {
+          "id": "r16",
+          "queryId": "q2",
+          "title": "3902 West Cleveland Street, Tampa FL 33609 (Palma Ceia) \u2014 1 Units, Zoning 00",
+          "url": "https://cleanwhale.us/buildings/ru/tampa/west-cleveland-street/3902",
+          "siteName": "cleanwhale.us",
+          "reason": "Near match only: 3902 West Cleveland Street, a different street from 3902 West Kennedy Boulevard; no business name."
+        },
+        {
+          "id": "r17",
+          "queryId": "q3",
+          "title": "Search for Corporations, Limited Liability Companies, Limited Partnerships, and Trademarks by Name",
+          "url": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResults?%20CONSTRUCTION%20INC.=&inquiryType=EntityName&searchTerm=SUNSHINE%20STATE%20ROOFING%20",
+          "siteName": "search.sunbiz.org",
+          "reason": "Sunbiz search page for an unrelated roofing entity; no Sable Palm Marine Supply record."
+        },
+        {
+          "id": "r18",
+          "queryId": "q3",
+          "title": "Detail by Officer/Registered Agent Name",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domp-531082-3da08949-0d12-4ed1-bdae-c521f89fc62c&directionType=CurrentList&inquirytype=OfficerRegisteredAgentName&listNameOrder=BROTSCHROBERT%205310820&searchNameOrder=BROTSCHROBERTC%205310821&searchTerm=Brotsky,%20Serge",
+          "siteName": "search.sunbiz.org",
+          "reason": "Sunbiz record for an Altamonte Springs entity at 610 Sable Palms Circle; \"Sable Palms\" street name only, not the business."
+        },
+        {
+          "id": "r19",
+          "queryId": "q3",
+          "title": "Hillsborough County Business Records \u2013 Business Search",
+          "url": "https://business-records.hillsboroughcountyfl.org",
+          "siteName": "business-records.hillsboroughcountyfl.org",
+          "reason": "Hillsborough County business search landing page; no entity-specific result."
+        },
+        {
+          "id": "r20",
+          "queryId": "q3",
+          "title": "Detail by Entity Name",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=SABALPALMSVILLAGEASSOCIATES%20L080001158580&SearchNameOrder=SABALPALMSVILLAGEASSOCIATES%20L080001158580&SearchTerm=SABAL%20PALMS%20VILLAGE%20ASSOCIATES,%20LLC",
+          "siteName": "search.sunbiz.org",
+          "reason": "Sunbiz record for Sabal Palms Village Associates, LLC in Naples; different name and location."
+        },
+        {
+          "id": "r21",
+          "queryId": "q3",
+          "title": "SnapshotReport",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/GetDocument?aggregateId=flal-l17000261265-dcf22d29-6a1c-4f24-acfb-eea50595a8d7&formatType=PDF&transactionId=l17000261265-re-6e00c716-27f3-487f-bb38-c1cf26ca41f8",
+          "siteName": "search.sunbiz.org",
+          "reason": "Sunbiz record for Raven Home Improvement, LLC at 3565 Sable Palm, Titusville; different entity and location."
+        },
+        {
+          "id": "r22",
+          "queryId": "q3",
+          "title": "search.sunbiz.org/Inquiry/CorporationSearch/SearchResults",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&SearchTerm=TWIN%20OAKS%20PROFESSIONAL%20CENTER,%20LLC&entityId=P97000055487&inquiryDirectionType=ForwardList&listNameOrder=TWINPALMSHOLLYWOOD%20L200000621240&searchNameOrder=TWINPALMSLANDSCAPINGLAWNSERVIC%20P970000554870",
+          "siteName": "search.sunbiz.org",
+          "reason": "Sunbiz search listing showing Twin Palms Marine Services LLC; shared word \"Palms\" and \"marine\" only, different entity."
+        },
+        {
+          "id": "r23",
+          "queryId": "q3",
+          "title": "FL SOS Business Search 2026: Florida Entity Lookup",
+          "url": "https://sosbusiness-search.org/fl-sos-business-search",
+          "siteName": "sosbusiness-search.org",
+          "reason": "Third-party Florida business search tool page; general guidance, no entity record."
+        },
+        {
+          "id": "r24",
+          "queryId": "q3",
+          "title": "Search Corporations, Limited Liability Companies, Limited Partnerships, and Trademarks by Officer or Registered Agent",
+          "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?ListNameOrder=SIMMONSBRIAN%20L220002389781&inquiryDirectionType=CurrentList&inquiryType=OfficerRegisteredAgentName&searchNameOrder=SIMMONSBRIAN%20L220002389781&searchTerm=Simmons%20%20%20%20%20%20%20%20%20%20%20%20%20Brian",
+          "siteName": "search.sunbiz.org",
+          "reason": "Sunbiz officer/registered agent search page for an unrelated individual; no match."
+        }
+      ]
+    },
+    "audit": [
+      {
+        "id": "TAR-2026-0125-A1",
+        "at": "2027-01-01T19:15:48.065503+00:00",
+        "actor": "Shared inbox connector",
+        "actorRole": "Mock Microsoft 365",
+        "type": "intake",
+        "title": "Submission received and grouped",
+        "detail": "Covering note and 4 attachments from Lucia Ferrante (Ferrante Risk Partners) grouped into one submission packet.",
+        "infoUsed": null,
+        "researchLog": null,
+        "decision": null
+      },
+      {
+        "id": "TAR-2026-0125-A2",
+        "at": "2027-01-01T19:15:56.188685+00:00",
+        "actor": "Triage agent",
+        "actorRole": "Preparation",
+        "type": "preparation",
+        "title": "Documents read and information extracted",
+        "detail": "4 of 4 documents parsed. 1 location mapped; 0 missing items and 0 conflicts recorded. 1 appetite exception identified.",
+        "infoUsed": [
+          "Application form: TAR-2026-0125-Application.pdf",
+          "Schedule of locations and values: TAR-2026-0125-StatementOfValues.xlsx",
+          "Claims history: TAR-2026-0125-LossRuns.pdf",
+          "Covering note: TAR-2026-0125-CoveringNote.pdf"
+        ],
+        "researchLog": null,
+        "decision": null
+      },
+      {
+        "id": "TAR-2026-0125-A3",
+        "at": "2027-01-01T19:16:08.254582+00:00",
+        "actor": "Triage agent",
+        "actorRole": "Research",
+        "type": "research",
+        "title": "Business research: No verified public information found",
+        "detail": "3 live web searches run; 0 verified sources accepted and 24 near matches rejected. External context only; research never changes submission facts or triggers a decision.",
+        "infoUsed": null,
+        "researchLog": [
+          "Provider: TinyFish Search API; searched at 2027-01-01T19:16:08.254582+00:00",
+          "Query: \"Sable Palm Marine Supply\" Tampa FL (No verified match. 8 results rejected.)",
+          "Query: \"3902 West Kennedy Boulevard\" Tampa FL 33609 (No verified match. 8 results rejected.)",
+          "Query: \"Sable Palm Marine Supply, Inc.\" Florida business records (No verified match. 8 results rejected.)",
+          "Rejected: Best 30 Marine Equipment Supplies in Tampa, FL with Reviews (https://www.yellowpages.com/tampa-fl/marine-equipment-supplies): Yellow Pages category listing for Tampa marine equipment; no Sable Palm Marine Supply name or 3902 W Kennedy address.",
+          "Rejected: 30 Best Local Marine Equipment Supplies in Tampa, FL (https://www.superpages.com/tampa-fl/marine-equipment-supplies): Superpages category listing; features other suppliers (e.g., First Choice Marine Supply), not the business.",
+          "Rejected: TOP 10 BEST Marine Store in Tampa, FL - (2026 Guide) - Quality & Affordability - Yelp (https://www.yelp.com/search?find_desc=Marine+Store&find_loc=Tampa%2C+FL): Yelp category search page for Tampa marine stores; no match to the business name or address.",
+          "Rejected: Boat Supplies, Chandleries and Marine Stores in Florida (http://www.sailmiami.com/Boat_Supplies/florida.htm): Statewide directory page of Florida boat supply stores; city list only, no business name match.",
+          "Rejected: Marine & Offshore Supplies Inc (https://boatplanet.com/pro/marine-offshore-supplies-inc): Different company (Marine & Offshore Supplies Inc) in Tampa; name does not match.",
+          "Rejected: JL Marine Systems Tampa FL, 33619 (https://www.manta.com/c/mmjqbz3/jl-marine-systems-inc): Different company (JL Marine Systems) on Palm River Road; no name or address match.",
+          "Rejected: Best 30 Wholesale Marine Supplies in Tampa, FL with Reviews - YP.com (https://www.yellowpages.com/tampa-fl/wholesale-marine-supplies): Yellow Pages wholesale marine supplies category page listing other Tampa companies.",
+          "Rejected: Marine & Boat Detailing Supplies in Tampa (https://marinedetailsupply.com/pages/tampa-marine-boat-detailing-products): Detailing products vendor page targeting Tampa; unrelated company, no name or address match.",
+          "Rejected: Tampa City Council - Meeting Transcription Detail (https://apps.tampagov.net/cttv_cc_webapp/Agenda.aspx?pkey=740): City Council record referencing 2006 West Kennedy Boulevard; different address and no business name.",
+          "Rejected: Provider Directory (https://provider.simplyhealthcareplans.com/docs/gpp/FLFL_SMH_LTC_ProviderDirectory_RegionD.pdf?v=202612242043): Health plan provider directory listing 4830 West Kennedy Boulevard; different address and no business name.",
+          "Rejected: Tampa, Florida, Tampa Real Estate, Real Estate In Tampa, Florida, Tampa Florida Page 1 (https://justtampabay.com/real_estate): Real estate directory listing 101 and 4100 West Kennedy Boulevard businesses; no Sable Palm Marine Supply.",
+          "Rejected: Campaign Contributions (https://dos.elections.myflorida.com/cgi-bin/TreFin.exe?account=84315&query=Submit%20Query%20Now&queryfor=1&queryorder=AMT&queryoutput=1&seqnum=0): Campaign contribution record for a West De Leon Street address; unrelated.",
+          "Rejected: zenodo.org/records/6726506/files/Tampa_Final_2022-06-18.csv (https://zenodo.org/records/6726506/files/Tampa_Final_2022-06-18.csv): Tree dataset record for 3707 W Cleveland St; different address and no business name.",
+          "Rejected: Active business entities in Tampa, FL (https://city-data.com/business-entities/Tampa-FL-Y.html): Business entity list entry for 3636 West Kennedy Boulevard (YDZDQ, LLC); different address and name.",
+          "Rejected: 3902 West North A Street, Tampa FL 33609 (Palma Ceia) \u2014 1 Units, Zoning 00 (https://cleanwhale.us/buildings/tampa/west-north-a-street/3902): Near match only: 3902 West North A Street, a different street from 3902 West Kennedy Boulevard; no business name.",
+          "Rejected: 3902 West Cleveland Street, Tampa FL 33609 (Palma Ceia) \u2014 1 Units, Zoning 00 (https://cleanwhale.us/buildings/ru/tampa/west-cleveland-street/3902): Near match only: 3902 West Cleveland Street, a different street from 3902 West Kennedy Boulevard; no business name.",
+          "Rejected: Search for Corporations, Limited Liability Companies, Limited Partnerships, and Trademarks by Name (https://search.sunbiz.org/Inquiry/corporationsearch/SearchResults?%20CONSTRUCTION%20INC.=&inquiryType=EntityName&searchTerm=SUNSHINE%20STATE%20ROOFING%20): Sunbiz search page for an unrelated roofing entity; no Sable Palm Marine Supply record.",
+          "Rejected: Detail by Officer/Registered Agent Name (https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domp-531082-3da08949-0d12-4ed1-bdae-c521f89fc62c&directionType=CurrentList&inquirytype=OfficerRegisteredAgentName&listNameOrder=BROTSCHROBERT%205310820&searchNameOrder=BROTSCHROBERTC%205310821&searchTerm=Brotsky,%20Serge): Sunbiz record for an Altamonte Springs entity at 610 Sable Palms Circle; \"Sable Palms\" street name only, not the business.",
+          "Rejected: Hillsborough County Business Records \u2013 Business Search (https://business-records.hillsboroughcountyfl.org): Hillsborough County business search landing page; no entity-specific result.",
+          "Rejected: Detail by Entity Name (https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=SABALPALMSVILLAGEASSOCIATES%20L080001158580&SearchNameOrder=SABALPALMSVILLAGEASSOCIATES%20L080001158580&SearchTerm=SABAL%20PALMS%20VILLAGE%20ASSOCIATES,%20LLC): Sunbiz record for Sabal Palms Village Associates, LLC in Naples; different name and location.",
+          "Rejected: SnapshotReport (https://search.sunbiz.org/Inquiry/CorporationSearch/GetDocument?aggregateId=flal-l17000261265-dcf22d29-6a1c-4f24-acfb-eea50595a8d7&formatType=PDF&transactionId=l17000261265-re-6e00c716-27f3-487f-bb38-c1cf26ca41f8): Sunbiz record for Raven Home Improvement, LLC at 3565 Sable Palm, Titusville; different entity and location.",
+          "Rejected: search.sunbiz.org/Inquiry/CorporationSearch/SearchResults (https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&SearchTerm=TWIN%20OAKS%20PROFESSIONAL%20CENTER,%20LLC&entityId=P97000055487&inquiryDirectionType=ForwardList&listNameOrder=TWINPALMSHOLLYWOOD%20L200000621240&searchNameOrder=TWINPALMSLANDSCAPINGLAWNSERVIC%20P970000554870): Sunbiz search listing showing Twin Palms Marine Services LLC; shared word \"Palms\" and \"marine\" only, different entity.",
+          "Rejected: FL SOS Business Search 2026: Florida Entity Lookup (https://sosbusiness-search.org/fl-sos-business-search): Third-party Florida business search tool page; general guidance, no entity record.",
+          "Rejected: Search Corporations, Limited Liability Companies, Limited Partnerships, and Trademarks by Officer or Registered Agent (https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?ListNameOrder=SIMMONSBRIAN%20L220002389781&inquiryDirectionType=CurrentList&inquiryType=OfficerRegisteredAgentName&searchNameOrder=SIMMONSBRIAN%20L220002389781&searchTerm=Simmons%20%20%20%20%20%20%20%20%20%20%20%20%20Brian): Sunbiz officer/registered agent search page for an unrelated individual; no match."
+        ],
+        "decision": null
+      },
+      {
+        "id": "TAR-2026-0125-A4",
+        "at": "2027-01-01T19:16:29.364462+00:00",
+        "actor": "Triage agent",
+        "actorRole": "Preparation",
+        "type": "report",
+        "title": "Preparation report composed",
+        "detail": "Blocks: Summary, Extracted overview, Business context, Appetite check. The agent makes no decision; a person decides and records the outcome.",
+        "infoUsed": [
+          "Application form: TAR-2026-0125-Application.pdf",
+          "Schedule of locations and values: TAR-2026-0125-StatementOfValues.xlsx",
+          "Claims history: TAR-2026-0125-LossRuns.pdf",
+          "Covering note: TAR-2026-0125-CoveringNote.pdf",
+          "Business context: live web research (3 searches), no verified match"
+        ],
+        "researchLog": null,
+        "decision": null
+      }
+    ]
+  },
+  "meta": {
+    "models_used": [
+      {
+        "step": "extraction",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      },
+      {
+        "step": "research_queries",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      },
+      {
+        "step": "research_judgement",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      },
+      {
+        "step": "report_composition",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      }
+    ],
+    "timings_ms": {
+      "intake": 141,
+      "extraction": 7979,
+      "research": 21221,
+      "checks_routing": 0,
+      "compose_report": 11953,
+      "finalize": 0
+    },
+    "checks": [
+      {
+        "id": "packet",
+        "label": "Application and schedule received",
+        "state": "pass",
+        "detail": "Both documents are in the packet and parsed."
+      },
+      {
+        "id": "claims",
+        "label": "Claims history current",
+        "state": "pass",
+        "detail": "Issued Dec 9, 2026, within the 90-day rule."
+      },
+      {
+        "id": "building",
+        "label": "Building details complete",
+        "state": "pass",
+        "detail": "Construction, age, sprinklers, area, and roof age are on file."
+      },
+      {
+        "id": "values",
+        "label": "Form agrees with schedule",
+        "state": "pass",
+        "detail": "Core values match across the application and schedule."
+      },
+      {
+        "id": "appetite",
+        "label": "Appetite exception found",
+        "state": "referral",
+        "detail": "Exceptions are always referred to the Chief Underwriting Officer."
+      }
+    ],
+    "routing": {
+      "insured_value": 5900000,
+      "value_authority": "underwriter",
+      "required_authority": "cuo",
+      "has_appetite_exception": true,
+      "appetite_status": "exception",
+      "readiness": "ready",
+      "open_items": 0
+    }
+  }
+}

@@ -1,0 +1,720 @@
+{
+  "run_id": "run-20270102T041219Z-425f705a",
+  "submission": {
+    "id": "TAR-2026-0124",
+    "inboxMessageId": "MSG-7072",
+    "subject": "New submission: Halstead Precision Metalworks, Green Bay WI",
+    "businessName": "Halstead Precision Metalworks",
+    "broker": {
+      "name": "Allison Voss",
+      "firm": "Voss & Kettering Risk Advisors",
+      "email": "avoss@vosskettering.com",
+      "phone": "(414) 555-0182"
+    },
+    "industry": "Metal fabrication and machine shops",
+    "city": "Green Bay",
+    "state": "WI",
+    "stateName": "Wisconsin",
+    "receivedAt": "2026-12-30T09:12:00-06:00",
+    "status": "new",
+    "readiness": "ready",
+    "insuredValue": 6800000,
+    "disputedFormValue": null,
+    "locationCount": 1,
+    "headline": "Contract machining and light metal fabrication, one location",
+    "documents": [
+      {
+        "id": "TAR-2026-0124-AF",
+        "kind": "application",
+        "kindLabel": "Application form",
+        "name": "TAR-2026-0124-AF.pdf",
+        "format": "PDF",
+        "pageCount": 2,
+        "sizeLabel": "2 KB",
+        "receivedAt": "2026-12-30T09:12:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Standard application form parsed",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7072",
+          "subject": "New submission: Halstead Precision Metalworks, Green Bay WI",
+          "attachmentIndex": 1,
+          "attachmentCount": 4
+        }
+      },
+      {
+        "id": "TAR-2026-0124-SCH",
+        "kind": "schedule",
+        "kindLabel": "Schedule of locations and values",
+        "name": "TAR-2026-0124-Schedule.xlsx",
+        "format": "Excel",
+        "pageCount": null,
+        "sizeLabel": "5 KB",
+        "receivedAt": "2026-12-30T09:12:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Schedule of locations and values parsed (5 rows)",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7072",
+          "subject": "New submission: Halstead Precision Metalworks, Green Bay WI",
+          "attachmentIndex": 2,
+          "attachmentCount": 4
+        }
+      },
+      {
+        "id": "TAR-2026-0124-CLM",
+        "kind": "claims",
+        "kindLabel": "Claims history",
+        "name": "TAR-2026-0124-LossRuns.pdf",
+        "format": "PDF",
+        "pageCount": 1,
+        "sizeLabel": "1 KB",
+        "receivedAt": "2026-12-30T09:12:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Loss runs issued Dec 12, 2026",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7072",
+          "subject": "New submission: Halstead Precision Metalworks, Green Bay WI",
+          "attachmentIndex": 3,
+          "attachmentCount": 4
+        }
+      },
+      {
+        "id": "TAR-2026-0124-NOTE",
+        "kind": "cover",
+        "kindLabel": "Covering note",
+        "name": "TAR-2026-0124-CoveringNote.pdf",
+        "format": "PDF",
+        "pageCount": 1,
+        "sizeLabel": "2 KB",
+        "receivedAt": "2026-12-30T09:12:00-06:00",
+        "parseStatus": "parsed",
+        "statusNote": "Covering note parsed",
+        "source": {
+          "connector": "Mock Microsoft 365 shared inbox",
+          "messageId": "MSG-7072",
+          "subject": "New submission: Halstead Precision Metalworks, Green Bay WI",
+          "attachmentIndex": 4,
+          "attachmentCount": 4
+        }
+      }
+    ],
+    "overview": {
+      "legalName": "Halstead Precision Metalworks, Inc.",
+      "industry": "Metal fabrication and machine shops",
+      "entityType": "S-corporation",
+      "yearFounded": 1988,
+      "annualRevenue": 14200000,
+      "employees": 64,
+      "operations": "Contract machining and light metal fabrication for industrial equipment makers. Cutting, forming, welding, and powder coating happen under one roof. Flammable liquids are limited to small daily quantities kept in rated cabinets.",
+      "locations": [
+        {
+          "id": "tar-2026-0124-loc-1",
+          "label": "Location 1",
+          "address": "1420 Velp Avenue",
+          "city": "Green Bay",
+          "state": "WI",
+          "zip": "54303",
+          "occupancy": "Metal fabrication and assembly, one shift",
+          "building": {
+            "construction": "Masonry, protected",
+            "stories": 1,
+            "yearBuilt": 1996,
+            "sprinklered": true,
+            "areaSqFt": 48000,
+            "roofAgeYears": 7
+          },
+          "values": {
+            "building": 3400000,
+            "contents": 2150000,
+            "businessIncome": 1250000,
+            "total": 6800000
+          }
+        }
+      ],
+      "valueSource": "Application form and schedule agree (total insured value)",
+      "claims": {
+        "status": "current",
+        "issueDate": "2026-12-12",
+        "periodStart": "2021-12-01",
+        "periodEnd": "2026-11-30",
+        "yearsProvided": 5,
+        "ageDays": 18,
+        "claimCount": 2,
+        "openClaims": 0,
+        "totalIncurred": 31500,
+        "note": "Five years of loss runs, issued Dec 12, 2026. 2 claims reported, 0 open.",
+        "items": [
+          {
+            "id": "tar-2026-0124-c1",
+            "dateOfLoss": "2023-04-18",
+            "cause": "Forklift damaged overhead door",
+            "status": "closed",
+            "totalIncurred": 12400
+          },
+          {
+            "id": "tar-2026-0124-c2",
+            "dateOfLoss": "2025-02-06",
+            "cause": "Roof leak damaged stored tooling",
+            "status": "closed",
+            "totalIncurred": 19100
+          }
+        ]
+      }
+    },
+    "missingItems": [],
+    "conflicts": [],
+    "appetite": [
+      {
+        "id": "appetite-industry",
+        "dimension": "Industry",
+        "subject": "Metal fabrication and machine shops",
+        "status": "within",
+        "finding": "Metal fabrication and machine shops is within the accepted industries list.",
+        "guideRef": {
+          "documentId": null,
+          "label": "Demo Appetite Guide (Q4 2026 demo edition)",
+          "locator": "Section 1: Industries, pp. 4-5"
+        }
+      },
+      {
+        "id": "appetite-building",
+        "dimension": "Building",
+        "subject": "Masonry, protected",
+        "status": "within",
+        "finding": "The building type is within the accepted list (Masonry, protected).",
+        "guideRef": {
+          "documentId": null,
+          "label": "Demo Appetite Guide (Q4 2026 demo edition)",
+          "locator": "Section 2: Building types, pp. 6-8"
+        }
+      },
+      {
+        "id": "appetite-state",
+        "dimension": "State",
+        "subject": "Wisconsin",
+        "status": "within",
+        "finding": "Wisconsin is within the accepted states list.",
+        "guideRef": {
+          "documentId": null,
+          "label": "Demo Appetite Guide (Q4 2026 demo edition)",
+          "locator": "Section 3: States, pp. 9-11"
+        }
+      }
+    ],
+    "report": {
+      "preparedAt": "2027-01-02T04:13:04.034027+00:00",
+      "blocks": [
+        {
+          "id": "summary",
+          "type": "summary",
+          "body": "Submission TAR-2026-0124 for Halstead Precision Metalworks, Inc. was received on 2026-12-30 from Allison Voss of Voss & Kettering Risk Advisors. The insured is an S-corporation founded in 1988 in metal fabrication and machine shops, with annual revenue of $14,200,000 and 64 employees. Operations are contract machining and light metal fabrication, with cutting, forming, welding, and powder coating at one location: 1420 Velp Avenue, Green Bay, WI 54303. The building is masonry, protected, one story, built in 1996, sprinklered, 48,000 sq ft, with roof age 7 years. Schedule values are building $3,400,000, contents $2,150,000, business income $1,250,000, and total $6,800,000. The packet includes an application and schedule, both parsed. Fixed checks pass for packet receipt, current claims history issued 2026-12-12 covering 2021-12-01 to 2026-11-30 with five years provided, two closed claims totaling $31,500 (forklift overhead door damage $12,400 in 2023; roof leak stored tooling $19,100 in 2025), complete building details, form and schedule agreement on core values, and within the demo appetite guide. No conflicts and no open items are recorded. Routing records insured value of $6,800,000, readiness as ready, value authority and required authority as Underwriter with limits up to $10M, no appetite exception, and appetite status within. External research searched at 2027-01-02T04:12:38.501992+00:00 via TinyFish Search API returned no verified match across 24 rejected results and no findings; results did not match both the business name and the Green Bay, WI or 1420 Velp Avenue anchor."
+        },
+        {
+          "id": "extracted-facts",
+          "type": "extracted_facts"
+        },
+        {
+          "id": "business-context",
+          "type": "business_context"
+        },
+        {
+          "id": "appetite",
+          "type": "appetite"
+        }
+      ]
+    },
+    "research": {
+      "status": "no_verified_match",
+      "searchedAt": "2027-01-02T04:12:38.501992+00:00",
+      "provider": "TinyFish Search API",
+      "summary": "None of the 24 search results matched both the business name Halstead Precision Metalworks and a Green Bay, WI or 1420 Velp Avenue anchor. Results were either unrelated companies, directory or government pages, or name-only near matches such as Halstead Machine and a Halstead Precision demo page with no Wisconsin location.",
+      "queries": [
+        {
+          "id": "q1",
+          "query": "Halstead Precision Metalworks Green Bay WI",
+          "note": "No verified match. 8 results rejected."
+        },
+        {
+          "id": "q2",
+          "query": "1420 Velp Avenue Green Bay WI 54303",
+          "note": "No verified match. 8 results rejected."
+        },
+        {
+          "id": "q3",
+          "query": "Halstead Precision Metalworks Inc Wisconsin",
+          "note": "No verified match. 8 results rejected."
+        }
+      ],
+      "findings": [],
+      "rejected": [
+        {
+          "id": "r1",
+          "queryId": "q1",
+          "title": "Wisconsin Manufacturing | Precision Shops & Metal Fabrication",
+          "url": "https://mfgbase.com/locations/wisconsin",
+          "siteName": "mfgbase.com",
+          "reason": "Directory/category listing of Wisconsin shops; no mention of the business name."
+        },
+        {
+          "id": "r2",
+          "queryId": "q1",
+          "title": "About - American Alloy",
+          "url": "https://american-alloy.com/about",
+          "siteName": "american-alloy.com",
+          "reason": "Different company (American Alloy/Badger Sheet Metal Works); name does not match."
+        },
+        {
+          "id": "r3",
+          "queryId": "q1",
+          "title": "Created Date Docket Number Case Name Inspection City ...",
+          "url": "https://www.oshrc.gov/wp-content/uploads/New_Case_listing_01012023-06302023.pdf",
+          "siteName": "www.oshrc.gov",
+          "reason": "Government case-listing PDF; no business name match."
+        },
+        {
+          "id": "r4",
+          "queryId": "q1",
+          "title": "REGISTERED CONTRACTORS (As of Feb 10 2025 )",
+          "url": "https://www.putnamcountyny.gov/images/Departments/Consumer_Affairs/PDF_Documents/CONTRACTOR%20LIST%20AS%20OF%20FEB%2010%202025.pdf",
+          "siteName": "www.putnamcountyny.gov",
+          "reason": "Putnam County, NY contractor list; unrelated to the business or location."
+        },
+        {
+          "id": "r5",
+          "queryId": "q1",
+          "title": "Titletown Manufacturing \u2013 Custom Parts on Time and on Budget",
+          "url": "https://titletownmfg.com",
+          "siteName": "titletownmfg.com",
+          "reason": "Different business (Titletown Manufacturing LLC); Green Bay location only."
+        },
+        {
+          "id": "r6",
+          "queryId": "q1",
+          "title": "Halstead Machine",
+          "url": "https://halsteadmachine.com/",
+          "siteName": "halsteadmachine.com",
+          "reason": "Shares only the word 'Halstead'; no Green Bay, WI or address anchor."
+        },
+        {
+          "id": "r7",
+          "queryId": "q1",
+          "title": "Bay Metal Works, Inc.",
+          "url": "https://industrynet.com/listing/3918366/bay-metal-works-inc",
+          "siteName": "industrynet.com",
+          "reason": "Different business (Bay Metal Works); name mismatch."
+        },
+        {
+          "id": "r8",
+          "queryId": "q1",
+          "title": "Precision Metal Stamping Green Bay | Metal Stamping Dies Green Bay | Metal Stamping Green Bay | Stamping Green Bay",
+          "url": "https://inntech.us/Wisconsin/precision-metal-stamping-green-bay-wi.html",
+          "siteName": "inntech.us",
+          "reason": "Different company (Innovative Technologies Corp); Green Bay keyword page only."
+        },
+        {
+          "id": "r9",
+          "queryId": "q2",
+          "title": "Velp Avenue | Green Bay, WI",
+          "url": "https://greenbaywi.gov/596/Velp-Avenue",
+          "siteName": "greenbaywi.gov",
+          "reason": "City of Green Bay page about Velp Avenue; not a business listing."
+        },
+        {
+          "id": "r10",
+          "queryId": "q2",
+          "title": "Velp Ave, Green Bay, Wisconsin",
+          "url": "https://www.mapquest.com/us/wisconsin/green-bay/54303/velp-ave-44.56344,-88.07456",
+          "siteName": "www.mapquest.com",
+          "reason": "MapQuest street page for Velp Ave; no business name."
+        },
+        {
+          "id": "r11",
+          "queryId": "q2",
+          "title": "Auto Repair in Green Bay, WI | Quality Auto Repair Inc.",
+          "url": "https://qualityautorepairinc.com",
+          "siteName": "qualityautorepairinc.com",
+          "reason": "Different business at nearby 1400 Velp Avenue (auto repair)."
+        },
+        {
+          "id": "r12",
+          "queryId": "q2",
+          "title": "Carole Anne Lietzow Obituary May 12, 2024",
+          "url": "https://www.blaneyfuneralhome.com/obituaries/carole-lietzow",
+          "siteName": "www.blaneyfuneralhome.com",
+          "reason": "Obituary page referencing 1420 Division Street; not the business or address."
+        },
+        {
+          "id": "r13",
+          "queryId": "q2",
+          "title": "Hurckman Heating & Cooling, About Us - Green Bay, WI 54303 - Carrier",
+          "url": "https://hurckmanheating.com/about-us",
+          "siteName": "hurckmanheating.com",
+          "reason": "Different business at nearby 1428 Velp Ave (HVAC company)."
+        },
+        {
+          "id": "r14",
+          "queryId": "q2",
+          "title": "U.S. Bankruptcy Court for the Eastern District of Wisconsin",
+          "url": "https://www.wieb.uscourts.gov/sites/default/files/chambers/gmh/Hypervibe%20195.pdf",
+          "siteName": "www.wieb.uscourts.gov",
+          "reason": "Bankruptcy court document; no business name match."
+        },
+        {
+          "id": "r15",
+          "queryId": "q2",
+          "title": "Moving near Ashwaubenon, WI - Google Maps",
+          "url": "https://www.google.com/maps/search/moving+truck+rental+locations+Ashwaubenon,+WI/",
+          "siteName": "www.google.com",
+          "reason": "Google Maps moving-truck search; no business name."
+        },
+        {
+          "id": "r16",
+          "queryId": "q2",
+          "title": "AmericInn by Wyndham Green Bay West",
+          "url": "https://www.wyndhamhotels.com/americinn/green-bay-wisconsin/americinn-lodge-and-suites-green-bay-west",
+          "siteName": "www.wyndhamhotels.com",
+          "reason": "Hotel listing; unrelated to the business."
+        },
+        {
+          "id": "r17",
+          "queryId": "q3",
+          "title": "WI Corporate Records Search: Name Availability Search",
+          "url": "https://apps.dfi.wi.gov/apps/corpsearch/nameAvailability.aspx",
+          "siteName": "apps.dfi.wi.gov",
+          "reason": "State name-availability search page; no business record shown."
+        },
+        {
+          "id": "r18",
+          "queryId": "q3",
+          "title": "Halstead Precision \u2014 CNC Machining, Prototypes & Production",
+          "url": "https://mglocalweb.com/demo/machine-shop",
+          "siteName": "mglocalweb.com",
+          "reason": "Demo/template page titled 'Halstead Precision' with no city, state, address, phone, or domain anchor."
+        },
+        {
+          "id": "r19",
+          "queryId": "q3",
+          "title": "Precision Metalworks Inc.",
+          "url": "https://www.precision-metalworks.com/",
+          "siteName": "www.precision-metalworks.com",
+          "reason": "Different company (Precision Metalworks Inc.); shares only a generic word."
+        },
+        {
+          "id": "r20",
+          "queryId": "q3",
+          "title": "About New Tech Metals: Veteran-Owned Precision Fabrication",
+          "url": "https://ntmetals.com/about",
+          "siteName": "ntmetals.com",
+          "reason": "Different company (New Tech Metals); name and location mismatch."
+        },
+        {
+          "id": "r21",
+          "queryId": "q3",
+          "title": "Halbach Welding & Machine - Malone",
+          "url": "https://www.mapquest.com/us/wisconsin/halbach-welding-machine-6840948",
+          "siteName": "www.mapquest.com",
+          "reason": "Similar name (Halbach Welding & Machine) in Malone, WI; not the business."
+        },
+        {
+          "id": "r22",
+          "queryId": "q3",
+          "title": "Industries : Halstead Machine",
+          "url": "https://halsteadmachine.com/industries",
+          "siteName": "halsteadmachine.com",
+          "reason": "Shares only the word 'Halstead'; no Green Bay, WI or address anchor."
+        },
+        {
+          "id": "r23",
+          "queryId": "q3",
+          "title": "Expert Precision Metal Stamping for Wisconsin and Beyond - HTT Inc.",
+          "url": "https://htt-inc.com/?hsLang=en",
+          "siteName": "htt-inc.com",
+          "reason": "Different company (HTT Inc. metal stamping); name mismatch."
+        },
+        {
+          "id": "r24",
+          "queryId": "q3",
+          "title": "High Quality Investment Casting - Wisconsin Precision Casting Corporation",
+          "url": "https://wisconsinprecision.com",
+          "siteName": "wisconsinprecision.com",
+          "reason": "Different company (Wisconsin Precision Casting, Lake Geneva/East Troy); name and location mismatch."
+        }
+      ]
+    },
+    "audit": [
+      {
+        "id": "TAR-2026-0124-A1",
+        "at": "2027-01-02T04:12:19.686829+00:00",
+        "actor": "Shared inbox connector",
+        "actorRole": "Mock Microsoft 365",
+        "type": "intake",
+        "title": "Submission received and grouped",
+        "detail": "Covering note and 4 attachments from Allison Voss (Voss & Kettering Risk Advisors) grouped into one submission packet.",
+        "infoUsed": null,
+        "researchLog": null,
+        "decision": null
+      },
+      {
+        "id": "TAR-2026-0124-A2",
+        "at": "2027-01-02T04:12:26.358463+00:00",
+        "actor": "Triage agent",
+        "actorRole": "Preparation",
+        "type": "preparation",
+        "title": "Documents read and information extracted",
+        "detail": "4 of 4 documents parsed. 1 location mapped; 0 missing items and 0 conflicts recorded.",
+        "infoUsed": [
+          "Application form: TAR-2026-0124-AF.pdf",
+          "Schedule of locations and values: TAR-2026-0124-Schedule.xlsx",
+          "Claims history: TAR-2026-0124-LossRuns.pdf",
+          "Covering note: TAR-2026-0124-CoveringNote.pdf"
+        ],
+        "researchLog": null,
+        "decision": null
+      },
+      {
+        "id": "TAR-2026-0124-A3",
+        "at": "2027-01-02T04:12:38.501992+00:00",
+        "actor": "Triage agent",
+        "actorRole": "Research",
+        "type": "research",
+        "title": "Business research: No verified public information found",
+        "detail": "3 live web searches run; 0 verified sources accepted and 24 near matches rejected. External context only; research never changes submission facts or triggers a decision.",
+        "infoUsed": null,
+        "researchLog": [
+          "Provider: TinyFish Search API; searched at 2027-01-02T04:12:38.501992+00:00",
+          "Query: Halstead Precision Metalworks Green Bay WI (No verified match. 8 results rejected.)",
+          "Query: 1420 Velp Avenue Green Bay WI 54303 (No verified match. 8 results rejected.)",
+          "Query: Halstead Precision Metalworks Inc Wisconsin (No verified match. 8 results rejected.)",
+          "Rejected: Wisconsin Manufacturing | Precision Shops & Metal Fabrication (https://mfgbase.com/locations/wisconsin): Directory/category listing of Wisconsin shops; no mention of the business name.",
+          "Rejected: About - American Alloy (https://american-alloy.com/about): Different company (American Alloy/Badger Sheet Metal Works); name does not match.",
+          "Rejected: Created Date Docket Number Case Name Inspection City ... (https://www.oshrc.gov/wp-content/uploads/New_Case_listing_01012023-06302023.pdf): Government case-listing PDF; no business name match.",
+          "Rejected: REGISTERED CONTRACTORS (As of Feb 10 2025 ) (https://www.putnamcountyny.gov/images/Departments/Consumer_Affairs/PDF_Documents/CONTRACTOR%20LIST%20AS%20OF%20FEB%2010%202025.pdf): Putnam County, NY contractor list; unrelated to the business or location.",
+          "Rejected: Titletown Manufacturing \u2013 Custom Parts on Time and on Budget (https://titletownmfg.com): Different business (Titletown Manufacturing LLC); Green Bay location only.",
+          "Rejected: Halstead Machine (https://halsteadmachine.com/): Shares only the word 'Halstead'; no Green Bay, WI or address anchor.",
+          "Rejected: Bay Metal Works, Inc. (https://industrynet.com/listing/3918366/bay-metal-works-inc): Different business (Bay Metal Works); name mismatch.",
+          "Rejected: Precision Metal Stamping Green Bay | Metal Stamping Dies Green Bay | Metal Stamping Green Bay | Stamping Green Bay (https://inntech.us/Wisconsin/precision-metal-stamping-green-bay-wi.html): Different company (Innovative Technologies Corp); Green Bay keyword page only.",
+          "Rejected: Velp Avenue | Green Bay, WI (https://greenbaywi.gov/596/Velp-Avenue): City of Green Bay page about Velp Avenue; not a business listing.",
+          "Rejected: Velp Ave, Green Bay, Wisconsin (https://www.mapquest.com/us/wisconsin/green-bay/54303/velp-ave-44.56344,-88.07456): MapQuest street page for Velp Ave; no business name.",
+          "Rejected: Auto Repair in Green Bay, WI | Quality Auto Repair Inc. (https://qualityautorepairinc.com): Different business at nearby 1400 Velp Avenue (auto repair).",
+          "Rejected: Carole Anne Lietzow Obituary May 12, 2024 (https://www.blaneyfuneralhome.com/obituaries/carole-lietzow): Obituary page referencing 1420 Division Street; not the business or address.",
+          "Rejected: Hurckman Heating & Cooling, About Us - Green Bay, WI 54303 - Carrier (https://hurckmanheating.com/about-us): Different business at nearby 1428 Velp Ave (HVAC company).",
+          "Rejected: U.S. Bankruptcy Court for the Eastern District of Wisconsin (https://www.wieb.uscourts.gov/sites/default/files/chambers/gmh/Hypervibe%20195.pdf): Bankruptcy court document; no business name match.",
+          "Rejected: Moving near Ashwaubenon, WI - Google Maps (https://www.google.com/maps/search/moving+truck+rental+locations+Ashwaubenon,+WI/): Google Maps moving-truck search; no business name.",
+          "Rejected: AmericInn by Wyndham Green Bay West (https://www.wyndhamhotels.com/americinn/green-bay-wisconsin/americinn-lodge-and-suites-green-bay-west): Hotel listing; unrelated to the business.",
+          "Rejected: WI Corporate Records Search: Name Availability Search (https://apps.dfi.wi.gov/apps/corpsearch/nameAvailability.aspx): State name-availability search page; no business record shown.",
+          "Rejected: Halstead Precision \u2014 CNC Machining, Prototypes & Production (https://mglocalweb.com/demo/machine-shop): Demo/template page titled 'Halstead Precision' with no city, state, address, phone, or domain anchor.",
+          "Rejected: Precision Metalworks Inc. (https://www.precision-metalworks.com/): Different company (Precision Metalworks Inc.); shares only a generic word.",
+          "Rejected: About New Tech Metals: Veteran-Owned Precision Fabrication (https://ntmetals.com/about): Different company (New Tech Metals); name and location mismatch.",
+          "Rejected: Halbach Welding & Machine - Malone (https://www.mapquest.com/us/wisconsin/halbach-welding-machine-6840948): Similar name (Halbach Welding & Machine) in Malone, WI; not the business.",
+          "Rejected: Industries : Halstead Machine (https://halsteadmachine.com/industries): Shares only the word 'Halstead'; no Green Bay, WI or address anchor.",
+          "Rejected: Expert Precision Metal Stamping for Wisconsin and Beyond - HTT Inc. (https://htt-inc.com/?hsLang=en): Different company (HTT Inc. metal stamping); name mismatch.",
+          "Rejected: High Quality Investment Casting - Wisconsin Precision Casting Corporation (https://wisconsinprecision.com): Different company (Wisconsin Precision Casting, Lake Geneva/East Troy); name and location mismatch."
+        ],
+        "decision": null
+      },
+      {
+        "id": "TAR-2026-0124-A4",
+        "at": "2027-01-02T04:13:04.034027+00:00",
+        "actor": "Triage agent",
+        "actorRole": "Preparation",
+        "type": "report",
+        "title": "Preparation report composed",
+        "detail": "Blocks: Summary, Extracted overview, Business context, Appetite check. The agent makes no decision; a person decides and records the outcome.",
+        "infoUsed": [
+          "Application form: TAR-2026-0124-AF.pdf",
+          "Schedule of locations and values: TAR-2026-0124-Schedule.xlsx",
+          "Claims history: TAR-2026-0124-LossRuns.pdf",
+          "Covering note: TAR-2026-0124-CoveringNote.pdf",
+          "Business context: live web research (3 searches), no verified match"
+        ],
+        "researchLog": null,
+        "decision": null
+      }
+    ]
+  },
+  "meta": {
+    "models_used": [
+      {
+        "step": "extraction",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      },
+      {
+        "step": "research_queries",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      },
+      {
+        "step": "research_judgement",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      },
+      {
+        "step": "report_composition",
+        "model": "deepseek-v4.1-flash",
+        "fallback_used": true
+      }
+    ],
+    "timings_ms": {
+      "intake": 97,
+      "extraction": 6570,
+      "research": 22879,
+      "checks_routing": 0,
+      "compose_report": 14796,
+      "finalize": 0
+    },
+    "checks": [
+      {
+        "id": "packet",
+        "label": "Application and schedule received",
+        "state": "pass",
+        "detail": "Both documents are in the packet and parsed."
+      },
+      {
+        "id": "claims",
+        "label": "Claims history current",
+        "state": "pass",
+        "detail": "Issued Dec 12, 2026, within the 90-day rule."
+      },
+      {
+        "id": "building",
+        "label": "Building details complete",
+        "state": "pass",
+        "detail": "Construction, age, sprinklers, area, and roof age are on file."
+      },
+      {
+        "id": "values",
+        "label": "Form agrees with schedule",
+        "state": "pass",
+        "detail": "Core values match across the application and schedule."
+      },
+      {
+        "id": "appetite",
+        "label": "Within demo appetite guide",
+        "state": "pass",
+        "detail": "Industry, building, and state are all within the demo guide."
+      }
+    ],
+    "routing": {
+      "insured_value": 6800000,
+      "value_authority": "underwriter",
+      "required_authority": "underwriter",
+      "has_appetite_exception": false,
+      "appetite_status": "within",
+      "readiness": "ready",
+      "open_items": 0
+    }
+  },
+  "trace": {
+    "submissionId": "TAR-2026-0124",
+    "savedAt": "2027-01-02T04:13:04.034864+00:00",
+    "notice": "Live trial trace, saved from real calls.",
+    "noticeDetail": "Prompts, raw outputs, and TinyFish search results are recorded for this run. The free model is tried first; OpenCode Go is used only on quota or availability errors.",
+    "providerLabel": "OpenCode",
+    "modelLabel": "deepseek-v4.1-flash (OpenCode Go fallback)",
+    "steps": [
+      {
+        "id": "intake",
+        "kind": "code",
+        "title": "Intake",
+        "summary": "Grouped 4 documents; parsed all 4. No model call.",
+        "at": "2027-01-02T04:12:19.689807+00:00",
+        "input": "Packet: TAR-2026-0124\nFixtures:\n- TAR-2026-0124-AF.pdf (Application form, PDF, document id TAR-2026-0124-AF)\n- TAR-2026-0124-Schedule.xlsx (Schedule of locations and values, Excel, document id TAR-2026-0124-SCH)\n- TAR-2026-0124-LossRuns.pdf (Claims history, PDF, document id TAR-2026-0124-CLM)\n- TAR-2026-0124-CoveringNote.pdf (Covering note, PDF, document id TAR-2026-0124-NOTE)",
+        "result": "Application form: TAR-2026-0124-AF.pdf (PDF, 2 pages) [parsed] Standard application form parsed\nTARNFIELD COMMERCIAL INSURANCE\nCOMMERCIAL PROPERTY APPLICATION\nSubmission reference: TAR-2026-0124\nSECTION 1: APPLICANT\nBusiness name (trade name): Halstead Precision Metalworks\nLegal name: Halstead Precision Metalworks, Inc.\nIndustry: Metal fabrication and machine shops\nEntity type: S-corporation\nYear founded: 1988\nAnnual revenue: $14,200,000\nEmployees: 64\nWebsite: Not provided\nBusiness phone: Not provided\nOperations: Contract machining and light metal fabrication for industrial equipment makers.\nCutting, forming, welding, and powder coating happen under one roof. Flammable liquids are\nlimited to small daily quantities kept in rated cabinets.\nBroker: Allison Voss\nFirm: Voss & Kettering Risk Advisors\nEmail: avoss@vosskettering.com\nPhone: (414) 555-0182\nSECTION 2: PROPERTY LOCATIONS\nLocation 1\nAddress: 1420 Velp Avenue\nCity: Green Bay\nState: WI\nZIP: 54303\nOccupancy: Metal fabrication and assembly, one shift\nConstruction: Masonry, protected\nNumber of stories: 1\nYear built: 1996\nSprinklered: Yes\nBuilding area (sq ft): 48,000\nRoof age (years): 7\nSECTION 3: VALUES\nLocation 1 values:\nBuilding: $3,400,000\nContents: $2,150,000\nBusiness income: $1,250,000\nTotal: $6,800,000\nTotal insured value stated on this form: $6,800,000\nSECTION 4: CLAIMS HISTORY\n\nClaims history: See attached loss runs.\n\nSchedule of locations and values: TAR-2026-0124-Schedule.xlsx (Excel) [parsed] Schedule of locations and values parsed (5 rows)\n[Sheet: Schedule of Values]\nVoss & Kettering Risk Advisors - Statement of Values\nSubmission: TAR-2026-0124 |  | Insured: Halstead Precision Metalworks, Inc.\nLocation | Address | City | State | ZIP | Occupancy | Construction | Stories | Year Built | Sprinklered | Area (sq ft) | Roof Age (years) | Building ($) | Contents ($) | Business Income ($) | Total ($)\nLocation 1 | 1420 Velp Avenue | Green Bay | WI | 54303 | Metal fabrication and assembly, one shift | Masonry, protected | 1 | 1996 | Yes | 48000 | 7 | 3400000 | 2150000 | 1250000 | 6800000\nTotal |  |  |  |  |  |  |  |  |  |  |  | 3400000 | 2150000 | 1250000 | 6800000\n\nClaims history: TAR-2026-0124-LossRuns.pdf (PDF, 1 page) [parsed] Loss runs issued Dec 12, 2026\nTARNFIELD COMMERCIAL INSURANCE\nFIVE-YEAR LOSS RUNS REPORT\nSubmission reference: TAR-2026-0124\nInsured: Halstead Precision Metalworks, Inc.\nLocation: 1420 Velp Avenue, Green Bay, WI 54303\nIssued: December 12, 2026\nPolicy period: 2021-12-01 to 2026-11-30\nYears provided: 5\nClaims reported: 2 total, 0 open\nTotal incurred: $31,500\nCLAIM DETAIL\nDate of loss: 2023-04-18\nCause: Forklift damaged overhead door\nStatus: closed\nTotal incurred: $12,400\nDate of loss: 2025-02-06\nCause: Roof leak damaged stored tooling\nStatus: closed\nTotal incurred: $19,100\nNo open claims. Loss runs are issued as of December 12, 2026.\n\nCovering note: TAR-2026-0124-CoveringNote.pdf (PDF, 1 page) [parsed] Covering note parsed\nVOSS & KETTERING RISK ADVISORS\nCommercial Insurance Brokers\nDecember 30, 2026\nTo: Tarnfield Commercial Insurance, Submission Desk\nFrom: Allison Voss, Voss & Kettering Risk Advisors\nEmail: avoss@vosskettering.com\nPhone: (414) 555-0182\nSubject: New submission: Halstead Precision Metalworks, Green Bay WI\nPlease find attached the commercial property submission for Halstead Precision Metalworks,\nInc. of Green Bay, Wisconsin.\nAttached documents:\n1. Completed commercial property application form\n2. Schedule of locations and values for Location 1\n3. Five-year loss runs issued December 12, 2026\n4. This covering note\nThe packet is complete and all documents listed above are attached. The insured operates\nfrom a single location at 1420 Velp Avenue, Green Bay, WI 54303. Please direct any questions\nto me.\nRegards,\nAllison Voss\nVoss & Kettering Risk Advisors"
+      },
+      {
+        "id": "extraction",
+        "kind": "llm",
+        "title": "Extraction",
+        "summary": "Model extracted validated facts: 1 location, 0 conflicts, 0 missing or stale items.",
+        "at": "2027-01-02T04:12:26.358463+00:00",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You extract facts from commercial insurance broker submissions for a human underwriter.\n\nRules:\n- Read only the supplied documents. Do not use outside knowledge and do not guess.\n- Copy values exactly as they appear. Use null for any field that is not present. Optional contact fields such as website, phone, email, or fax are never missing items.\n- Dates must use ISO format YYYY-MM-DD. Use true or false for sprinklered. Use \"closed\" or \"open\" for claim status.\n- When two documents disagree, record both figures in conflicts. Never choose one.\n- Record a missing or stale item in missing_items only for a core requirement supported by the documents: the application form, the schedule of locations and values, a five-year claims history issued within 90 days, building details for a location, or core insured values. Never list optional fields.\n- Never recommend, suggest, approve, decline, quote, or refer. Do not make decisions.\n- Return only JSON that matches the requested shape."
+          },
+          {
+            "role": "user",
+            "content": "Extract the submission facts from the broker documents below.\n\n### 1. Application form: TAR-2026-0124-AF.pdf (PDF, 2 pages)\nTARNFIELD COMMERCIAL INSURANCE\nCOMMERCIAL PROPERTY APPLICATION\nSubmission reference: TAR-2026-0124\nSECTION 1: APPLICANT\nBusiness name (trade name): Halstead Precision Metalworks\nLegal name: Halstead Precision Metalworks, Inc.\nIndustry: Metal fabrication and machine shops\nEntity type: S-corporation\nYear founded: 1988\nAnnual revenue: $14,200,000\nEmployees: 64\nWebsite: Not provided\nBusiness phone: Not provided\nOperations: Contract machining and light metal fabrication for industrial equipment makers.\nCutting, forming, welding, and powder coating happen under one roof. Flammable liquids are\nlimited to small daily quantities kept in rated cabinets.\nBroker: Allison Voss\nFirm: Voss & Kettering Risk Advisors\nEmail: avoss@vosskettering.com\nPhone: (414) 555-0182\nSECTION 2: PROPERTY LOCATIONS\nLocation 1\nAddress: 1420 Velp Avenue\nCity: Green Bay\nState: WI\nZIP: 54303\nOccupancy: Metal fabrication and assembly, one shift\nConstruction: Masonry, protected\nNumber of stories: 1\nYear built: 1996\nSprinklered: Yes\nBuilding area (sq ft): 48,000\nRoof age (years): 7\nSECTION 3: VALUES\nLocation 1 values:\nBuilding: $3,400,000\nContents: $2,150,000\nBusiness income: $1,250,000\nTotal: $6,800,000\nTotal insured value stated on this form: $6,800,000\nSECTION 4: CLAIMS HISTORY\n\nClaims history: See attached loss runs.\n\n### 2. Schedule of locations and values: TAR-2026-0124-Schedule.xlsx (Excel)\n[Sheet: Schedule of Values]\nVoss & Kettering Risk Advisors - Statement of Values\nSubmission: TAR-2026-0124 |  | Insured: Halstead Precision Metalworks, Inc.\nLocation | Address | City | State | ZIP | Occupancy | Construction | Stories | Year Built | Sprinklered | Area (sq ft) | Roof Age (years) | Building ($) | Contents ($) | Business Income ($) | Total ($)\nLocation 1 | 1420 Velp Avenue | Green Bay | WI | 54303 | Metal fabrication and assembly, one shift | Masonry, protected | 1 | 1996 | Yes | 48000 | 7 | 3400000 | 2150000 | 1250000 | 6800000\nTotal |  |  |  |  |  |  |  |  |  |  |  | 3400000 | 2150000 | 1250000 | 6800000\n\n### 3. Claims history: TAR-2026-0124-LossRuns.pdf (PDF, 1 page)\nTARNFIELD COMMERCIAL INSURANCE\nFIVE-YEAR LOSS RUNS REPORT\nSubmission reference: TAR-2026-0124\nInsured: Halstead Precision Metalworks, Inc.\nLocation: 1420 Velp Avenue, Green Bay, WI 54303\nIssued: December 12, 2026\nPolicy period: 2021-12-01 to 2026-11-30\nYears provided: 5\nClaims reported: 2 total, 0 open\nTotal incurred: $31,500\nCLAIM DETAIL\nDate of loss: 2023-04-18\nCause: Forklift damaged overhead door\nStatus: closed\nTotal incurred: $12,400\nDate of loss: 2025-02-06\nCause: Roof leak damaged stored tooling\nStatus: closed\nTotal incurred: $19,100\nNo open claims. Loss runs are issued as of December 12, 2026.\n\n### 4. Covering note: TAR-2026-0124-CoveringNote.pdf (PDF, 1 page)\nVOSS & KETTERING RISK ADVISORS\nCommercial Insurance Brokers\nDecember 30, 2026\nTo: Tarnfield Commercial Insurance, Submission Desk\nFrom: Allison Voss, Voss & Kettering Risk Advisors\nEmail: avoss@vosskettering.com\nPhone: (414) 555-0182\nSubject: New submission: Halstead Precision Metalworks, Green Bay WI\nPlease find attached the commercial property submission for Halstead Precision Metalworks,\nInc. of Green Bay, Wisconsin.\nAttached documents:\n1. Completed commercial property application form\n2. Schedule of locations and values for Location 1\n3. Five-year loss runs issued December 12, 2026\n4. This covering note\nThe packet is complete and all documents listed above are attached. The insured operates\nfrom a single location at 1420 Velp Avenue, Green Bay, WI 54303. Please direct any questions\nto me.\nRegards,\nAllison Voss\nVoss & Kettering Risk Advisors\n\nReturn JSON only with this exact shape. Every key shown is required unless the type says null. Use snake_case keys.\n{\n  \"business\": {\n    \"business_name\": \"string or null\",\n    \"legal_name\": \"string or null\",\n    \"industry\": \"string or null\",\n    \"entity_type\": \"string or null\",\n    \"year_founded\": \"integer or null\",\n    \"annual_revenue\": \"integer or null\",\n    \"employees\": \"integer or null\",\n    \"operations\": \"string or null\",\n    \"website\": \"string or null\",\n    \"phone\": \"string or null\"\n  },\n  \"broker\": {\n    \"name\": \"string or null\",\n    \"firm\": \"string or null\",\n    \"email\": \"string or null\",\n    \"phone\": \"string or null\"\n  },\n  \"locations\": [\n    {\n      \"label\": \"string\",\n      \"address\": \"string\",\n      \"city\": \"string\",\n      \"state\": \"two-letter state code\",\n      \"zip\": \"string\",\n      \"occupancy\": \"string\",\n      \"building\": {\n        \"construction\": \"string or null\",\n        \"stories\": \"integer or null\",\n        \"year_built\": \"integer or null\",\n        \"sprinklered\": \"boolean or null\",\n        \"area_sq_ft\": \"integer or null\",\n        \"roof_age_years\": \"integer or null\"\n      },\n      \"values\": {\n        \"building\": \"integer\",\n        \"contents\": \"integer\",\n        \"business_income\": \"integer\",\n        \"total\": \"integer\"\n      }\n    }\n  ],\n  \"claims\": {\n    \"received\": \"boolean\",\n    \"issue_date\": \"YYYY-MM-DD or null\",\n    \"period_start\": \"YYYY-MM-DD or null\",\n    \"period_end\": \"YYYY-MM-DD or null\",\n    \"years_provided\": \"integer or null\",\n    \"claim_count\": \"integer or null\",\n    \"open_claims\": \"integer or null\",\n    \"total_incurred\": \"integer or null\",\n    \"items\": [\n      {\n        \"date_of_loss\": \"YYYY-MM-DD\",\n        \"cause\": \"string\",\n        \"status\": \"closed or open\",\n        \"total_incurred\": \"integer\"\n      }\n    ]\n  },\n  \"conflicts\": [\n    {\n      \"field\": \"string\",\n      \"application_form\": \"string\",\n      \"schedule\": \"string\",\n      \"note\": \"string or null\",\n      \"broker_question\": \"string or null\",\n      \"source_locator\": \"string or null\"\n    }\n  ],\n  \"missing_items\": [\n    {\n      \"kind\": \"missing or stale\",\n      \"title\": \"string\",\n      \"detail\": \"string\",\n      \"broker_question\": \"string or null\",\n      \"source_label\": \"string or null\",\n      \"source_locator\": \"string or null\"\n    }\n  ]\n}"
+          }
+        ],
+        "rawOutput": "{\n  \"business\": {\n    \"business_name\": \"Halstead Precision Metalworks\",\n    \"legal_name\": \"Halstead Precision Metalworks, Inc.\",\n    \"industry\": \"Metal fabrication and machine shops\",\n    \"entity_type\": \"S-corporation\",\n    \"year_founded\": 1988,\n    \"annual_revenue\": 14200000,\n    \"employees\": 64,\n    \"operations\": \"Contract machining and light metal fabrication for industrial equipment makers. Cutting, forming, welding, and powder coating happen under one roof. Flammable liquids are limited to small daily quantities kept in rated cabinets.\",\n    \"website\": null,\n    \"phone\": null\n  },\n  \"broker\": {\n    \"name\": \"Allison Voss\",\n    \"firm\": \"Voss & Kettering Risk Advisors\",\n    \"email\": \"avoss@vosskettering.com\",\n    \"phone\": \"(414) 555-0182\"\n  },\n  \"locations\": [\n    {\n      \"label\": \"Location 1\",\n      \"address\": \"1420 Velp Avenue\",\n      \"city\": \"Green Bay\",\n      \"state\": \"WI\",\n      \"zip\": \"54303\",\n      \"occupancy\": \"Metal fabrication and assembly, one shift\",\n      \"building\": {\n        \"construction\": \"Masonry, protected\",\n        \"stories\": 1,\n        \"year_built\": 1996,\n        \"sprinklered\": true,\n        \"area_sq_ft\": 48000,\n        \"roof_age_years\": 7\n      },\n      \"values\": {\n        \"building\": 3400000,\n        \"contents\": 2150000,\n        \"business_income\": 1250000,\n        \"total\": 6800000\n      }\n    }\n  ],\n  \"claims\": {\n    \"received\": true,\n    \"issue_date\": \"2026-12-12\",\n    \"period_start\": \"2021-12-01\",\n    \"period_end\": \"2026-11-30\",\n    \"years_provided\": 5,\n    \"claim_count\": 2,\n    \"open_claims\": 0,\n    \"total_incurred\": 31500,\n    \"items\": [\n      {\n        \"date_of_loss\": \"2023-04-18\",\n        \"cause\": \"Forklift damaged overhead door\",\n        \"status\": \"closed\",\n        \"total_incurred\": 12400\n      },\n      {\n        \"date_of_loss\": \"2025-02-06\",\n        \"cause\": \"Roof leak damaged stored tooling\",\n        \"status\": \"closed\",\n        \"total_incurred\": 19100\n      }\n    ]\n  },\n  \"conflicts\": [],\n  \"missing_items\": []\n}",
+        "result": "Validated extraction for Halstead Precision Metalworks: 1 location, 0 conflicts, 0 missing or stale items; claims received."
+      },
+      {
+        "id": "research",
+        "kind": "llm",
+        "title": "Research",
+        "summary": "Planned and ran 3 TinyFish searches; model verified candidates and returned no verified match.",
+        "at": "2027-01-02T04:12:26.358945+00:00",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You plan public web searches for a commercial insurance submission.\n\nRules:\n- Produce 1 to 3 short search queries that could find the business's own website or public business records.\n- Use the business name with city and state in one query, and the street address in another query.\n- Never recommend, suggest, approve, decline, quote, or refer.\n- Return only JSON in this shape: {\"queries\": [{\"query\": \"...\", \"purpose\": \"...\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Plan 1 to 3 public web search queries for this business.\nBusiness: Halstead Precision Metalworks\nLegal name: Halstead Precision Metalworks, Inc.\nLocation: Green Bay, WI (Wisconsin)\nStreet address anchors: 1420 Velp Avenue, Green Bay, WI 54303\nReturn JSON only in this shape: {\"queries\": [{\"query\": \"search query text\", \"purpose\": \"why this search helps verify the business\"}]}"
+          },
+          {
+            "role": "system",
+            "content": "You verify public web search results for a commercial insurance submission.\n\nRules:\n- A result is a finding only when it matches both the business name and at least one location anchor from the packet: city and state, street address, phone, or an owned domain.\n- Reject directory pages, category pages, sitemaps, and companies that share only a word or a surname. List every rejected near match with a short reason.\n- Base the answer only on the supplied search results. Do not invent sources or facts.\n- External research never changes submission facts and never triggers a decision, referral, or routing change.\n- Never recommend, suggest, approve, decline, quote, or refer.\n- Return only JSON that matches the requested shape."
+          },
+          {
+            "role": "user",
+            "content": "Verify these public web search results for the business. Apply the verification rule to every candidate. Return only JSON in this shape:\n{\"summary\": \"one or two plain sentences about what the searches found\", \"findings\": [{\"candidate_id\": \"...\", \"summary\": \"...\", \"conflict_note\": null}], \"rejected\": [{\"candidate_id\": \"...\", \"reason\": \"short reason\"}]}\n\nSearch context:\n{\n  \"business\": {\n    \"business_name\": \"Halstead Precision Metalworks\",\n    \"legal_name\": \"Halstead Precision Metalworks, Inc.\",\n    \"city\": \"Green Bay\",\n    \"state\": \"WI (Wisconsin)\"\n  },\n  \"verification_anchors\": {\n    \"business_names\": [\n      \"Halstead Precision Metalworks\",\n      \"Halstead Precision Metalworks, Inc.\"\n    ],\n    \"city_and_state\": \"Green Bay, WI (Wisconsin)\",\n    \"street_addresses\": [\n      \"1420 Velp Avenue\"\n    ],\n    \"phones\": [],\n    \"owned_domains\": []\n  },\n  \"searches\": [\n    {\n      \"query_id\": \"q1\",\n      \"query\": \"Halstead Precision Metalworks Green Bay WI\",\n      \"available\": true,\n      \"results\": [\n        {\n          \"candidate_id\": \"q1-c1\",\n          \"position\": 1,\n          \"title\": \"Wisconsin Manufacturing | Precision Shops & Metal Fabrication\",\n          \"url\": \"https://mfgbase.com/locations/wisconsin\",\n          \"site_name\": \"mfgbase.com\",\n          \"snippet\": \"Green Bay, WI CNC machining and fabrication (Spirit Way). Machining facility at 2257 American Blvd De Pere. - CNC Machining - Waterjet\"\n        },\n        {\n          \"candidate_id\": \"q1-c2\",\n          \"position\": 2,\n          \"title\": \"About - American Alloy\",\n          \"url\": \"https://american-alloy.com/about\",\n          \"site_name\": \"american-alloy.com\",\n          \"snippet\": \"The company\\u2019s Green Bay facility carries forward the legacy of Badger Sheet Metal Works, a manufacturing organization founded in 1923 with a long history of serving industrial customers throughout the\"\n        },\n        {\n          \"candidate_id\": \"q1-c3\",\n          \"position\": 3,\n          \"title\": \"Created Date Docket Number Case Name Inspection City ...\",\n          \"url\": \"https://www.oshrc.gov/wp-content/uploads/New_Case_listing_01012023-06302023.pdf\",\n          \"site_name\": \"www.oshrc.gov\",\n          \"snippet\": \"Created Date Docket Number Case Name Inspection City. Green Bay Wisconsin 1637182\"\n        },\n        {\n          \"candidate_id\": \"q1-c4\",\n          \"position\": 4,\n          \"title\": \"REGISTERED CONTRACTORS (As of Feb 10 2025 )\",\n          \"url\": \"https://www.putnamcountyny.gov/images/Departments/Consumer_Affairs/PDF_Documents/CONTRACTOR%20LIST%20AS%20OF%20FEB%2010%202025.pdf\",\n          \"site_name\": \"www.putnamcountyny.gov\",\n          \"snippet\": \"914-847-0230 \\u2026 914-382-6192. LANDSCAPING/LAWNMOWING,EXCAVATION/MASONRY,ASPHALT/BLACKTO. PRECISION PROPERTY SOLUTIONS. PRECISION RESTORATION. ...\"\n        },\n        {\n          \"candidate_id\": \"q1-c5\",\n          \"position\": 5,\n          \"title\": \"Titletown Manufacturing \\u2013 Custom Parts on Time and on Budget\",\n          \"url\": \"https://titletownmfg.com\",\n          \"site_name\": \"titletownmfg.com\",\n          \"snippet\": \"Welcome to Titletown Manufacturing LLC, a leading metalwork and fabrication shop located in Green Bay, Wisconsin. Industrial customers throughout the region depend on our experienced team to meet\"\n        },\n        {\n          \"candidate_id\": \"q1-c6\",\n          \"position\": 6,\n          \"title\": \"Halstead Machine\",\n          \"url\": \"https://halsteadmachine.com/\",\n          \"site_name\": \"halsteadmachine.com\",\n          \"snippet\": \"Our shop offers a wide range of machining capabilities, including the production of basic parts and weldments to the fabrication of precision tools, dies molds ...\"\n        },\n        {\n          \"candidate_id\": \"q1-c7\",\n          \"position\": 7,\n          \"title\": \"Bay Metal Works, Inc.\",\n          \"url\": \"https://industrynet.com/listing/3918366/bay-metal-works-inc\",\n          \"site_name\": \"industrynet.com\",\n          \"snippet\": \"Metal Works, Inc. ![](/images/icons/icon_fav.png) ## Precision sheet metal fabrication, specializing in laser cutting, including tube & pipe cutting, waterjet cutting & high-definition plasma cutting\"\n        },\n        {\n          \"candidate_id\": \"q1-c8\",\n          \"position\": 8,\n          \"title\": \"Precision Metal Stamping Green Bay | Metal Stamping Dies Green Bay | Metal Stamping Green Bay | Stamping Green Bay\",\n          \"url\": \"https://inntech.us/Wisconsin/precision-metal-stamping-green-bay-wi.html\",\n          \"site_name\": \"inntech.us\",\n          \"snippet\": \"/// GREEN BAY PRECISION METAL STAMPING ## Our Precision Metal Stamping Services in Green Bay Innovative Technologies Corporation has spent the last two decades creating a state of the art stamping\"\n        }\n      ]\n    },\n    {\n      \"query_id\": \"q2\",\n      \"query\": \"1420 Velp Avenue Green Bay WI 54303\",\n      \"available\": true,\n      \"results\": [\n        {\n          \"candidate_id\": \"q2-c1\",\n          \"position\": 1,\n          \"title\": \"Velp Avenue | Green Bay, WI\",\n          \"url\": \"https://greenbaywi.gov/596/Velp-Avenue\",\n          \"site_name\": \"greenbaywi.gov\",\n          \"snippet\": \"Historically a key industrial corridor into the City, Velp Avenue between Military and Mather is poised for new commercial, residential, and light industrial redevelopment. Velp Avenue is a main entry\"\n        },\n        {\n          \"candidate_id\": \"q2-c2\",\n          \"position\": 2,\n          \"title\": \"Velp Ave, Green Bay, Wisconsin\",\n          \"url\": \"https://www.mapquest.com/us/wisconsin/green-bay/54303/velp-ave-44.56344,-88.07456\",\n          \"site_name\": \"www.mapquest.com\",\n          \"snippet\": \"Get more information for Velp Ave in Green Bay, Wisconsin. See reviews, map, get the address, and find directions. Velp Ave, Green Bay, Wisconsin, 54303\"\n        },\n        {\n          \"candidate_id\": \"q2-c3\",\n          \"position\": 3,\n          \"title\": \"Auto Repair in Green Bay, WI | Quality Auto Repair Inc.\",\n          \"url\": \"https://qualityautorepairinc.com\",\n          \"site_name\": \"qualityautorepairinc.com\",\n          \"snippet\": \"Quality Auto Repair Inc. is **CALL US FOR AN APPOINTMENT TODAY = [**920-499-5591** ](tel:+1-920-4995591)** **Mon-Fri 8:00 AM-4:30 PM** **Closed Sat-Sun** **1400 Velp Avenue, Green Bay, WI 54303**\"\n        },\n        {\n          \"candidate_id\": \"q2-c4\",\n          \"position\": 4,\n          \"title\": \"Carole Anne Lietzow Obituary May 12, 2024\",\n          \"url\": \"https://www.blaneyfuneralhome.com/obituaries/carole-lietzow\",\n          \"site_name\": \"www.blaneyfuneralhome.com\",\n          \"snippet\": \"Carole Ann Lietzow, age 82, formerly of Green Bay, WI \\u2026 on Velp Avenue. 1420 Division Street, Green Bay, WI 54303 Starts at 11:00 am\"\n        },\n        {\n          \"candidate_id\": \"q2-c5\",\n          \"position\": 5,\n          \"title\": \"Hurckman Heating & Cooling, About Us - Green Bay, WI 54303 - Carrier\",\n          \"url\": \"https://hurckmanheating.com/about-us\",\n          \"site_name\": \"hurckmanheating.com\",\n          \"snippet\": \"areas: Bellevue | Black Creek | De Pere | Denmark | Green Bay | Howard | Luxemburg | Pulaski | Saumico | Seymour | Sobieski | Union Hurckman Heating & Cooling \\u2014 1428 Velp Ave., Green Bay, WI 54303\"\n        },\n        {\n          \"candidate_id\": \"q2-c6\",\n          \"position\": 6,\n          \"title\": \"U.S. Bankruptcy Court for the Eastern District of Wisconsin\",\n          \"url\": \"https://www.wieb.uscourts.gov/sites/default/files/chambers/gmh/Hypervibe%20195.pdf\",\n          \"site_name\": \"www.wieb.uscourts.gov\",\n          \"snippet\": \"Green Bay, WI 54313. Jonathan Cook Priority Green Bay, WI 54303 815 Division St.\"\n        },\n        {\n          \"candidate_id\": \"q2-c7\",\n          \"position\": 7,\n          \"title\": \"Moving near Ashwaubenon, WI - Google Maps\",\n          \"url\": \"https://www.google.com/maps/search/moving+truck+rental+locations+Ashwaubenon,+WI/\",\n          \"site_name\": \"www.google.com\",\n          \"snippet\": \"Velp Ave, Green Bay, WI 54303, United States +1 920-497-9521 \\u30fb +1 920-499-8813 \\u30fb +1 844-611-4582\"\n        },\n        {\n          \"candidate_id\": \"q2-c8\",\n          \"position\": 8,\n          \"title\": \"AmericInn by Wyndham Green Bay West\",\n          \"url\": \"https://www.wyndhamhotels.com/americinn/green-bay-wisconsin/americinn-lodge-and-suites-green-bay-west\",\n          \"site_name\": \"www.wyndhamhotels.com\",\n          \"snippet\": \"At AmericInn by Wyndham Green Bay West, experience genuine hospitality with our friendly staff, free breakfast, and free WiFi. Book now for a quality stay ...\"\n        }\n      ]\n    },\n    {\n      \"query_id\": \"q3\",\n      \"query\": \"Halstead Precision Metalworks Inc Wisconsin\",\n      \"available\": true,\n      \"results\": [\n        {\n          \"candidate_id\": \"q3-c1\",\n          \"position\": 1,\n          \"title\": \"WI Corporate Records Search: Name Availability Search\",\n          \"url\": \"https://apps.dfi.wi.gov/apps/corpsearch/nameAvailability.aspx\",\n          \"site_name\": \"apps.dfi.wi.gov\",\n          \"snippet\": \"State of Wisconsin Department of Financial Institutions\"\n        },\n        {\n          \"candidate_id\": \"q3-c2\",\n          \"position\": 2,\n          \"title\": \"Halstead Precision \\u2014 CNC Machining, Prototypes & Production\",\n          \"url\": \"https://mglocalweb.com/demo/machine-shop\",\n          \"site_name\": \"mglocalweb.com\",\n          \"snippet\": \"inspected under one roof. No brokered work, no unnamed subcontractors between your drawing and your parts. Finishing and heat treat go to certified vendors we audit, and their certs ship with ours.\"\n        },\n        {\n          \"candidate_id\": \"q3-c3\",\n          \"position\": 3,\n          \"title\": \"Precision Metalworks Inc.\",\n          \"url\": \"https://www.precision-metalworks.com/\",\n          \"site_name\": \"www.precision-metalworks.com\",\n          \"snippet\": \"Our 20,000 square foot facility is equipped with CNC machines and a full service weld shop to fulfill each and every order.\"\n        },\n        {\n          \"candidate_id\": \"q3-c4\",\n          \"position\": 4,\n          \"title\": \"About New Tech Metals: Veteran-Owned Precision Fabrication\",\n          \"url\": \"https://ntmetals.com/about\",\n          \"site_name\": \"ntmetals.com\",\n          \"snippet\": \"Tech Metals has been fabricating precision metal for more than four decades. In 2003, three Blackman brothers, **Jeff**, **Keith**, and **David Blackman**, acquired the company and built it into the\"\n        },\n        {\n          \"candidate_id\": \"q3-c5\",\n          \"position\": 5,\n          \"title\": \"Halbach Welding & Machine - Malone\",\n          \"url\": \"https://www.mapquest.com/us/wisconsin/halbach-welding-machine-6840948\",\n          \"site_name\": \"www.mapquest.com\",\n          \"snippet\": \"W2068 County Road Q, Malone, WI, 53049-1537 we bring over 40 years of trusted experience to every weld, roll, and custom metal project. We handle everything ...\"\n        },\n        {\n          \"candidate_id\": \"q3-c6\",\n          \"position\": 6,\n          \"title\": \"Industries : Halstead Machine\",\n          \"url\": \"https://halsteadmachine.com/industries\",\n          \"site_name\": \"halsteadmachine.com\",\n          \"snippet\": \"Leading the precision industrial custom machining services industry, Halstead Machine Inc offers flexible solutions for all applications to the industries we serve. Our design team is continuously\"\n        },\n        {\n          \"candidate_id\": \"q3-c7\",\n          \"position\": 7,\n          \"title\": \"Expert Precision Metal Stamping for Wisconsin and Beyond - HTT Inc.\",\n          \"url\": \"https://htt-inc.com/?hsLang=en\",\n          \"site_name\": \"htt-inc.com\",\n          \"snippet\": \"We provide turnkey metal stamping solutions tailored to your specifications. With 30 presses ranging from 25 to 500 tons, we can handle a wide range of materials and thicknesses from .002\\\" to\"\n        },\n        {\n          \"candidate_id\": \"q3-c8\",\n          \"position\": 8,\n          \"title\": \"High Quality Investment Casting - Wisconsin Precision Casting Corporation\",\n          \"url\": \"https://wisconsinprecision.com\",\n          \"site_name\": \"wisconsinprecision.com\",\n          \"snippet\": \"answer any questions you may have about a particular alloy or any application. Our Locations, Lake Geneva: 300 Interchange N, Lake Geneva, WI 53147 W405 Co Hwy L, East Troy, WI 53120 262-248-4461\"\n        }\n      ]\n    }\n  ]\n}"
+          }
+        ],
+        "toolCalls": [
+          {
+            "name": "search_web",
+            "arguments": "{\n  \"query\": \"Halstead Precision Metalworks Green Bay WI\",\n  \"purpose\": \"Find the business's own website or public business listings to verify its identity and location.\",\n  \"params\": {\n    \"location\": \"US\",\n    \"language\": \"en\"\n  }\n}",
+            "result": "{\n  \"status\": \"ok\",\n  \"error\": null,\n  \"candidates\": [\n    {\n      \"position\": 1,\n      \"title\": \"Wisconsin Manufacturing | Precision Shops & Metal Fabrication\",\n      \"url\": \"https://mfgbase.com/locations/wisconsin\",\n      \"site_name\": \"mfgbase.com\",\n      \"snippet\": \"Green Bay, WI\\nCNC machining and fabrication (Spirit Way). Machining facility at 2257 American Blvd De Pere.\\n- CNC Machining\\n- Waterjet\"\n    },\n    {\n      \"position\": 2,\n      \"title\": \"About - American Alloy\",\n      \"url\": \"https://american-alloy.com/about\",\n      \"site_name\": \"american-alloy.com\",\n      \"snippet\": \"The company\\u2019s Green Bay facility carries forward the legacy of Badger Sheet Metal Works, a manufacturing organization founded in 1923 with a long history of serving industrial customers throughout the\"\n    },\n    {\n      \"position\": 3,\n      \"title\": \"Created Date Docket Number Case Name Inspection City ...\",\n      \"url\": \"https://www.oshrc.gov/wp-content/uploads/New_Case_listing_01012023-06302023.pdf\",\n      \"site_name\": \"www.oshrc.gov\",\n      \"snippet\": \"Created Date Docket Number Case Name Inspection City. Green Bay Wisconsin 1637182\"\n    },\n    {\n      \"position\": 4,\n      \"title\": \"REGISTERED CONTRACTORS (As of Feb 10 2025 )\",\n      \"url\": \"https://www.putnamcountyny.gov/images/Departments/Consumer_Affairs/PDF_Documents/CONTRACTOR%20LIST%20AS%20OF%20FEB%2010%202025.pdf\",\n      \"site_name\": \"www.putnamcountyny.gov\",\n      \"snippet\": \"914-847-0230 \\u2026 914-382-6192. LANDSCAPING/LAWNMOWING,EXCAVATION/MASONRY,ASPHALT/BLACKTO. PRECISION PROPERTY SOLUTIONS. PRECISION RESTORATION. ...\"\n    },\n    {\n      \"position\": 5,\n      \"title\": \"Titletown Manufacturing \\u2013 Custom Parts on Time and on Budget\",\n      \"url\": \"https://titletownmfg.com\",\n      \"site_name\": \"titletownmfg.com\",\n      \"snippet\": \"Welcome to Titletown Manufacturing LLC, a leading metalwork and fabrication shop located in Green Bay, Wisconsin.\\nIndustrial customers throughout the region depend on our experienced team to meet\"\n    },\n    {\n      \"position\": 6,\n      \"title\": \"Halstead Machine\",\n      \"url\": \"https://halsteadmachine.com/\",\n      \"site_name\": \"halsteadmachine.com\",\n      \"snippet\": \"Our shop offers a wide range of machining capabilities, including the production of basic parts and weldments to the fabrication of precision tools, dies molds ...\"\n    },\n    {\n      \"position\": 7,\n      \"title\": \"Bay Metal Works, Inc.\",\n      \"url\": \"https://industrynet.com/listing/3918366/bay-metal-works-inc\",\n      \"site_name\": \"industrynet.com\",\n      \"snippet\": \"Metal Works, Inc. ![](/images/icons/icon_fav.png) ## Precision sheet metal fabrication, specializing in laser cutting, including tube & pipe cutting, waterjet cutting & high-definition plasma cutting\"\n    },\n    {\n      \"position\": 8,\n      \"title\": \"Precision Metal Stamping Green Bay | Metal Stamping Dies Green Bay | Metal Stamping Green Bay | Stamping Green Bay\",\n      \"url\": \"https://inntech.us/Wisconsin/precision-metal-stamping-green-bay-wi.html\",\n      \"site_name\": \"inntech.us\",\n      \"snippet\": \"/// GREEN BAY PRECISION METAL STAMPING\\n## Our Precision Metal Stamping Services in Green Bay\\nInnovative Technologies Corporation has spent the last two decades creating a state of the art stamping\"\n    }\n  ]\n}"
+          },
+          {
+            "name": "search_web",
+            "arguments": "{\n  \"query\": \"1420 Velp Avenue Green Bay WI 54303\",\n  \"purpose\": \"Verify the street address through public records, maps, or directory listings.\",\n  \"params\": {\n    \"location\": \"US\",\n    \"language\": \"en\"\n  }\n}",
+            "result": "{\n  \"status\": \"ok\",\n  \"error\": null,\n  \"candidates\": [\n    {\n      \"position\": 1,\n      \"title\": \"Velp Avenue | Green Bay, WI\",\n      \"url\": \"https://greenbaywi.gov/596/Velp-Avenue\",\n      \"site_name\": \"greenbaywi.gov\",\n      \"snippet\": \"Historically a key industrial corridor into the City, Velp Avenue between Military and Mather is poised for new commercial, residential, and light industrial redevelopment. Velp Avenue is a main entry\"\n    },\n    {\n      \"position\": 2,\n      \"title\": \"Velp Ave, Green Bay, Wisconsin\",\n      \"url\": \"https://www.mapquest.com/us/wisconsin/green-bay/54303/velp-ave-44.56344,-88.07456\",\n      \"site_name\": \"www.mapquest.com\",\n      \"snippet\": \"Get more information for Velp Ave in Green Bay, Wisconsin. See reviews, map, get the address, and find directions. Velp Ave, Green Bay, Wisconsin, 54303\"\n    },\n    {\n      \"position\": 3,\n      \"title\": \"Auto Repair in Green Bay, WI | Quality Auto Repair Inc.\",\n      \"url\": \"https://qualityautorepairinc.com\",\n      \"site_name\": \"qualityautorepairinc.com\",\n      \"snippet\": \"Quality Auto Repair Inc. is\\n\\n**CALL US FOR AN APPOINTMENT TODAY = [**920-499-5591** ](tel:+1-920-4995591)**\\n**Mon-Fri 8:00 AM-4:30 PM**\\n**Closed Sat-Sun**\\n**1400 Velp Avenue, Green Bay, WI 54303**\"\n    },\n    {\n      \"position\": 4,\n      \"title\": \"Carole Anne Lietzow Obituary May 12, 2024\",\n      \"url\": \"https://www.blaneyfuneralhome.com/obituaries/carole-lietzow\",\n      \"site_name\": \"www.blaneyfuneralhome.com\",\n      \"snippet\": \"Carole Ann Lietzow, age 82, formerly of Green Bay, WI \\u2026 on Velp Avenue. 1420 Division Street, Green Bay, WI 54303 Starts at 11:00 am\"\n    },\n    {\n      \"position\": 5,\n      \"title\": \"Hurckman Heating & Cooling, About Us - Green Bay, WI 54303 - Carrier\",\n      \"url\": \"https://hurckmanheating.com/about-us\",\n      \"site_name\": \"hurckmanheating.com\",\n      \"snippet\": \"areas:\\nBellevue | Black Creek | De Pere | Denmark | Green Bay | Howard | Luxemburg | Pulaski | Saumico | Seymour | Sobieski | Union\\nHurckman Heating & Cooling \\u2014 1428 Velp Ave., Green Bay, WI 54303\"\n    },\n    {\n      \"position\": 6,\n      \"title\": \"U.S. Bankruptcy Court for the Eastern District of Wisconsin\",\n      \"url\": \"https://www.wieb.uscourts.gov/sites/default/files/chambers/gmh/Hypervibe%20195.pdf\",\n      \"site_name\": \"www.wieb.uscourts.gov\",\n      \"snippet\": \"Green Bay, WI 54313. Jonathan Cook Priority Green Bay, WI 54303 815 Division St.\"\n    },\n    {\n      \"position\": 7,\n      \"title\": \"Moving near Ashwaubenon, WI - Google Maps\",\n      \"url\": \"https://www.google.com/maps/search/moving+truck+rental+locations+Ashwaubenon,+WI/\",\n      \"site_name\": \"www.google.com\",\n      \"snippet\": \"Velp Ave, Green Bay, WI 54303, United States +1 920-497-9521 \\u30fb +1 920-499-8813 \\u30fb +1 844-611-4582\"\n    },\n    {\n      \"position\": 8,\n      \"title\": \"AmericInn by Wyndham Green Bay West\",\n      \"url\": \"https://www.wyndhamhotels.com/americinn/green-bay-wisconsin/americinn-lodge-and-suites-green-bay-west\",\n      \"site_name\": \"www.wyndhamhotels.com\",\n      \"snippet\": \"At AmericInn by Wyndham Green Bay West, experience genuine hospitality with our friendly staff, free breakfast, and free WiFi. Book now for a quality stay ...\"\n    }\n  ]\n}"
+          },
+          {
+            "name": "search_web",
+            "arguments": "{\n  \"query\": \"Halstead Precision Metalworks Inc Wisconsin\",\n  \"purpose\": \"Look for public business records confirming the legal entity name and status.\",\n  \"params\": {\n    \"location\": \"US\",\n    \"language\": \"en\"\n  }\n}",
+            "result": "{\n  \"status\": \"ok\",\n  \"error\": null,\n  \"candidates\": [\n    {\n      \"position\": 1,\n      \"title\": \"WI Corporate Records Search: Name Availability Search\",\n      \"url\": \"https://apps.dfi.wi.gov/apps/corpsearch/nameAvailability.aspx\",\n      \"site_name\": \"apps.dfi.wi.gov\",\n      \"snippet\": \"State of Wisconsin\\nDepartment of Financial Institutions\"\n    },\n    {\n      \"position\": 2,\n      \"title\": \"Halstead Precision \\u2014 CNC Machining, Prototypes & Production\",\n      \"url\": \"https://mglocalweb.com/demo/machine-shop\",\n      \"site_name\": \"mglocalweb.com\",\n      \"snippet\": \"inspected under one roof. No brokered work, no unnamed subcontractors between your drawing and your parts. Finishing and heat treat go to certified vendors we audit, and their certs ship with ours.\"\n    },\n    {\n      \"position\": 3,\n      \"title\": \"Precision Metalworks Inc.\",\n      \"url\": \"https://www.precision-metalworks.com/\",\n      \"site_name\": \"www.precision-metalworks.com\",\n      \"snippet\": \"Our 20,000 square foot facility is equipped with CNC machines and a full service weld shop to fulfill each and every order.\"\n    },\n    {\n      \"position\": 4,\n      \"title\": \"About New Tech Metals: Veteran-Owned Precision Fabrication\",\n      \"url\": \"https://ntmetals.com/about\",\n      \"site_name\": \"ntmetals.com\",\n      \"snippet\": \"Tech Metals has been fabricating precision metal for more than four decades. In 2003, three Blackman brothers, **Jeff**, **Keith**, and **David Blackman**, acquired the company and built it into the\"\n    },\n    {\n      \"position\": 5,\n      \"title\": \"Halbach Welding & Machine - Malone\",\n      \"url\": \"https://www.mapquest.com/us/wisconsin/halbach-welding-machine-6840948\",\n      \"site_name\": \"www.mapquest.com\",\n      \"snippet\": \"W2068 County Road Q, Malone, WI, 53049-1537 we bring over 40 years of trusted experience to every weld, roll, and custom metal project. We handle everything ...\"\n    },\n    {\n      \"position\": 6,\n      \"title\": \"Industries : Halstead Machine\",\n      \"url\": \"https://halsteadmachine.com/industries\",\n      \"site_name\": \"halsteadmachine.com\",\n      \"snippet\": \"Leading the precision industrial custom machining services industry, Halstead Machine Inc offers flexible solutions for all applications to the industries we serve. Our design team is continuously\"\n    },\n    {\n      \"position\": 7,\n      \"title\": \"Expert Precision Metal Stamping for Wisconsin and Beyond - HTT Inc.\",\n      \"url\": \"https://htt-inc.com/?hsLang=en\",\n      \"site_name\": \"htt-inc.com\",\n      \"snippet\": \"We provide turnkey metal stamping solutions tailored to your specifications. With 30 presses ranging from 25 to 500 tons, we can handle a wide range of materials and thicknesses from .002\\\" to\"\n    },\n    {\n      \"position\": 8,\n      \"title\": \"High Quality Investment Casting - Wisconsin Precision Casting Corporation\",\n      \"url\": \"https://wisconsinprecision.com\",\n      \"site_name\": \"wisconsinprecision.com\",\n      \"snippet\": \"answer any questions you may have about a particular alloy or any application.\\nOur Locations, Lake Geneva: 300 Interchange N, Lake Geneva, WI 53147\\nW405 Co Hwy L, East Troy, WI 53120\\n262-248-4461\"\n    }\n  ]\n}"
+          }
+        ],
+        "rawOutput": "[Query planning model output]\n{\"queries\":[{\"query\":\"Halstead Precision Metalworks Green Bay WI\",\"purpose\":\"Find the business's own website or public business listings to verify its identity and location.\"},{\"query\":\"1420 Velp Avenue Green Bay WI 54303\",\"purpose\":\"Verify the street address through public records, maps, or directory listings.\"},{\"query\":\"Halstead Precision Metalworks Inc Wisconsin\",\"purpose\":\"Look for public business records confirming the legal entity name and status.\"}]}\n\n--------------------------------\n\n[Verification model output]\n{\"summary\": \"None of the 24 search results matched both the business name Halstead Precision Metalworks and a Green Bay, WI or 1420 Velp Avenue anchor. Results were either unrelated companies, directory or government pages, or name-only near matches such as Halstead Machine and a Halstead Precision demo page with no Wisconsin location.\", \"findings\": [], \"rejected\": [{\"candidate_id\": \"q1-c1\", \"reason\": \"Directory/category listing of Wisconsin shops; no mention of the business name.\"}, {\"candidate_id\": \"q1-c2\", \"reason\": \"Different company (American Alloy/Badger Sheet Metal Works); name does not match.\"}, {\"candidate_id\": \"q1-c3\", \"reason\": \"Government case-listing PDF; no business name match.\"}, {\"candidate_id\": \"q1-c4\", \"reason\": \"Putnam County, NY contractor list; unrelated to the business or location.\"}, {\"candidate_id\": \"q1-c5\", \"reason\": \"Different business (Titletown Manufacturing LLC); Green Bay location only.\"}, {\"candidate_id\": \"q1-c6\", \"reason\": \"Shares only the word 'Halstead'; no Green Bay, WI or address anchor.\"}, {\"candidate_id\": \"q1-c7\", \"reason\": \"Different business (Bay Metal Works); name mismatch.\"}, {\"candidate_id\": \"q1-c8\", \"reason\": \"Different company (Innovative Technologies Corp); Green Bay keyword page only.\"}, {\"candidate_id\": \"q2-c1\", \"reason\": \"City of Green Bay page about Velp Avenue; not a business listing.\"}, {\"candidate_id\": \"q2-c2\", \"reason\": \"MapQuest street page for Velp Ave; no business name.\"}, {\"candidate_id\": \"q2-c3\", \"reason\": \"Different business at nearby 1400 Velp Avenue (auto repair).\"}, {\"candidate_id\": \"q2-c4\", \"reason\": \"Obituary page referencing 1420 Division Street; not the business or address.\"}, {\"candidate_id\": \"q2-c5\", \"reason\": \"Different business at nearby 1428 Velp Ave (HVAC company).\"}, {\"candidate_id\": \"q2-c6\", \"reason\": \"Bankruptcy court document; no business name match.\"}, {\"candidate_id\": \"q2-c7\", \"reason\": \"Google Maps moving-truck search; no business name.\"}, {\"candidate_id\": \"q2-c8\", \"reason\": \"Hotel listing; unrelated to the business.\"}, {\"candidate_id\": \"q3-c1\", \"reason\": \"State name-availability search page; no business record shown.\"}, {\"candidate_id\": \"q3-c2\", \"reason\": \"Demo/template page titled 'Halstead Precision' with no city, state, address, phone, or domain anchor.\"}, {\"candidate_id\": \"q3-c3\", \"reason\": \"Different company (Precision Metalworks Inc.); shares only a generic word.\"}, {\"candidate_id\": \"q3-c4\", \"reason\": \"Different company (New Tech Metals); name and location mismatch.\"}, {\"candidate_id\": \"q3-c5\", \"reason\": \"Similar name (Halbach Welding & Machine) in Malone, WI; not the business.\"}, {\"candidate_id\": \"q3-c6\", \"reason\": \"Shares only the word 'Halstead'; no Green Bay, WI or address anchor.\"}, {\"candidate_id\": \"q3-c7\", \"reason\": \"Different company (HTT Inc. metal stamping); name mismatch.\"}, {\"candidate_id\": \"q3-c8\", \"reason\": \"Different company (Wisconsin Precision Casting, Lake Geneva/East Troy); name and location mismatch.\"}]}",
+        "result": "{\n  \"status\": \"no_verified_match\",\n  \"searchedAt\": \"2027-01-02T04:12:38.501992+00:00\",\n  \"provider\": \"TinyFish Search API\",\n  \"summary\": \"None of the 24 search results matched both the business name Halstead Precision Metalworks and a Green Bay, WI or 1420 Velp Avenue anchor. Results were either unrelated companies, directory or government pages, or name-only near matches such as Halstead Machine and a Halstead Precision demo page with no Wisconsin location.\",\n  \"queries\": [\n    {\n      \"id\": \"q1\",\n      \"query\": \"Halstead Precision Metalworks Green Bay WI\",\n      \"note\": \"No verified match. 8 results rejected.\"\n    },\n    {\n      \"id\": \"q2\",\n      \"query\": \"1420 Velp Avenue Green Bay WI 54303\",\n      \"note\": \"No verified match. 8 results rejected.\"\n    },\n    {\n      \"id\": \"q3\",\n      \"query\": \"Halstead Precision Metalworks Inc Wisconsin\",\n      \"note\": \"No verified match. 8 results rejected.\"\n    }\n  ],\n  \"findings\": [],\n  \"rejected\": [\n    {\n      \"id\": \"r1\",\n      \"queryId\": \"q1\",\n      \"title\": \"Wisconsin Manufacturing | Precision Shops & Metal Fabrication\",\n      \"url\": \"https://mfgbase.com/locations/wisconsin\",\n      \"siteName\": \"mfgbase.com\",\n      \"reason\": \"Directory/category listing of Wisconsin shops; no mention of the business name.\"\n    },\n    {\n      \"id\": \"r2\",\n      \"queryId\": \"q1\",\n      \"title\": \"About - American Alloy\",\n      \"url\": \"https://american-alloy.com/about\",\n      \"siteName\": \"american-alloy.com\",\n      \"reason\": \"Different company (American Alloy/Badger Sheet Metal Works); name does not match.\"\n    },\n    {\n      \"id\": \"r3\",\n      \"queryId\": \"q1\",\n      \"title\": \"Created Date Docket Number Case Name Inspection City ...\",\n      \"url\": \"https://www.oshrc.gov/wp-content/uploads/New_Case_listing_01012023-06302023.pdf\",\n      \"siteName\": \"www.oshrc.gov\",\n      \"reason\": \"Government case-listing PDF; no business name match.\"\n    },\n    {\n      \"id\": \"r4\",\n      \"queryId\": \"q1\",\n      \"title\": \"REGISTERED CONTRACTORS (As of Feb 10 2025 )\",\n      \"url\": \"https://www.putnamcountyny.gov/images/Departments/Consumer_Affairs/PDF_Documents/CONTRACTOR%20LIST%20AS%20OF%20FEB%2010%202025.pdf\",\n      \"siteName\": \"www.putnamcountyny.gov\",\n      \"reason\": \"Putnam County, NY contractor list; unrelated to the business or location.\"\n    },\n    {\n      \"id\": \"r5\",\n      \"queryId\": \"q1\",\n      \"title\": \"Titletown Manufacturing \\u2013 Custom Parts on Time and on Budget\",\n      \"url\": \"https://titletownmfg.com\",\n      \"siteName\": \"titletownmfg.com\",\n      \"reason\": \"Different business (Titletown Manufacturing LLC); Green Bay location only.\"\n    },\n    {\n      \"id\": \"r6\",\n      \"queryId\": \"q1\",\n      \"title\": \"Halstead Machine\",\n      \"url\": \"https://halsteadmachine.com/\",\n      \"siteName\": \"halsteadmachine.com\",\n      \"reason\": \"Shares only the word 'Halstead'; no Green Bay, WI or address anchor.\"\n    },\n    {\n      \"id\": \"r7\",\n      \"queryId\": \"q1\",\n      \"title\": \"Bay Metal Works, Inc.\",\n      \"url\": \"https://industrynet.com/listing/3918366/bay-metal-works-inc\",\n      \"siteName\": \"industrynet.com\",\n      \"reason\": \"Different business (Bay Metal Works); name mismatch.\"\n    },\n    {\n      \"id\": \"r8\",\n      \"queryId\": \"q1\",\n      \"title\": \"Precision Metal Stamping Green Bay | Metal Stamping Dies Green Bay | Metal Stamping Green Bay | Stamping Green Bay\",\n      \"url\": \"https://inntech.us/Wisconsin/precision-metal-stamping-green-bay-wi.html\",\n      \"siteName\": \"inntech.us\",\n      \"reason\": \"Different company (Innovative Technologies Corp); Green Bay keyword page only.\"\n    },\n    {\n      \"id\": \"r9\",\n      \"queryId\": \"q2\",\n      \"title\": \"Velp Avenue | Green Bay, WI\",\n      \"url\": \"https://greenbaywi.gov/596/Velp-Avenue\",\n      \"siteName\": \"greenbaywi.gov\",\n      \"reason\": \"City of Green Bay page about Velp Avenue; not a business listing.\"\n    },\n    {\n      \"id\": \"r10\",\n      \"queryId\": \"q2\",\n      \"title\": \"Velp Ave, Green Bay, Wisconsin\",\n      \"url\": \"https://www.mapquest.com/us/wisconsin/green-bay/54303/velp-ave-44.56344,-88.07456\",\n      \"siteName\": \"www.mapquest.com\",\n      \"reason\": \"MapQuest street page for Velp Ave; no business name.\"\n    },\n    {\n      \"id\": \"r11\",\n      \"queryId\": \"q2\",\n      \"title\": \"Auto Repair in Green Bay, WI | Quality Auto Repair Inc.\",\n      \"url\": \"https://qualityautorepairinc.com\",\n      \"siteName\": \"qualityautorepairinc.com\",\n      \"reason\": \"Different business at nearby 1400 Velp Avenue (auto repair).\"\n    },\n    {\n      \"id\": \"r12\",\n      \"queryId\": \"q2\",\n      \"title\": \"Carole Anne Lietzow Obituary May 12, 2024\",\n      \"url\": \"https://www.blaneyfuneralhome.com/obituaries/carole-lietzow\",\n      \"siteName\": \"www.blaneyfuneralhome.com\",\n      \"reason\": \"Obituary page referencing 1420 Division Street; not the business or address.\"\n    },\n    {\n      \"id\": \"r13\",\n      \"queryId\": \"q2\",\n      \"title\": \"Hurckman Heating & Cooling, About Us - Green Bay, WI 54303 - Carrier\",\n      \"url\": \"https://hurckmanheating.com/about-us\",\n      \"siteName\": \"hurckmanheating.com\",\n      \"reason\": \"Different business at nearby 1428 Velp Ave (HVAC company).\"\n    },\n    {\n      \"id\": \"r14\",\n      \"queryId\": \"q2\",\n      \"title\": \"U.S. Bankruptcy Court for the Eastern District of Wisconsin\",\n      \"url\": \"https://www.wieb.uscourts.gov/sites/default/files/chambers/gmh/Hypervibe%20195.pdf\",\n      \"siteName\": \"www.wieb.uscourts.gov\",\n      \"reason\": \"Bankruptcy court document; no business name match.\"\n    },\n    {\n      \"id\": \"r15\",\n      \"queryId\": \"q2\",\n      \"title\": \"Moving near Ashwaubenon, WI - Google Maps\",\n      \"url\": \"https://www.google.com/maps/search/moving+truck+rental+locations+Ashwaubenon,+WI/\",\n      \"siteName\": \"www.google.com\",\n      \"reason\": \"Google Maps moving-truck search; no business name.\"\n    },\n    {\n      \"id\": \"r16\",\n      \"queryId\": \"q2\",\n      \"title\": \"AmericInn by Wyndham Green Bay West\",\n      \"url\": \"https://www.wyndhamhotels.com/americinn/green-bay-wisconsin/americinn-lodge-and-suites-green-bay-west\",\n      \"siteName\": \"www.wyndhamhotels.com\",\n      \"reason\": \"Hotel listing; unrelated to the business.\"\n    },\n    {\n      \"id\": \"r17\",\n      \"queryId\": \"q3\",\n      \"title\": \"WI Corporate Records Search: Name Availability Search\",\n      \"url\": \"https://apps.dfi.wi.gov/apps/corpsearch/nameAvailability.aspx\",\n      \"siteName\": \"apps.dfi.wi.gov\",\n      \"reason\": \"State name-availability search page; no business record shown.\"\n    },\n    {\n      \"id\": \"r18\",\n      \"queryId\": \"q3\",\n      \"title\": \"Halstead Precision \\u2014 CNC Machining, Prototypes & Production\",\n      \"url\": \"https://mglocalweb.com/demo/machine-shop\",\n      \"siteName\": \"mglocalweb.com\",\n      \"reason\": \"Demo/template page titled 'Halstead Precision' with no city, state, address, phone, or domain anchor.\"\n    },\n    {\n      \"id\": \"r19\",\n      \"queryId\": \"q3\",\n      \"title\": \"Precision Metalworks Inc.\",\n      \"url\": \"https://www.precision-metalworks.com/\",\n      \"siteName\": \"www.precision-metalworks.com\",\n      \"reason\": \"Different company (Precision Metalworks Inc.); shares only a generic word.\"\n    },\n    {\n      \"id\": \"r20\",\n      \"queryId\": \"q3\",\n      \"title\": \"About New Tech Metals: Veteran-Owned Precision Fabrication\",\n      \"url\": \"https://ntmetals.com/about\",\n      \"siteName\": \"ntmetals.com\",\n      \"reason\": \"Different company (New Tech Metals); name and location mismatch.\"\n    },\n    {\n      \"id\": \"r21\",\n      \"queryId\": \"q3\",\n      \"title\": \"Halbach Welding & Machine - Malone\",\n      \"url\": \"https://www.mapquest.com/us/wisconsin/halbach-welding-machine-6840948\",\n      \"siteName\": \"www.mapquest.com\",\n      \"reason\": \"Similar name (Halbach Welding & Machine) in Malone, WI; not the business.\"\n    },\n    {\n      \"id\": \"r22\",\n      \"queryId\": \"q3\",\n      \"title\": \"Industries : Halstead Machine\",\n      \"url\": \"https://halsteadmachine.com/industries\",\n      \"siteName\": \"halsteadmachine.com\",\n      \"reason\": \"Shares only the word 'Halstead'; no Green Bay, WI or address anchor.\"\n    },\n    {\n      \"id\": \"r23\",\n      \"queryId\": \"q3\",\n      \"title\": \"Expert Precision Metal Stamping for Wisconsin and Beyond - HTT Inc.\",\n      \"url\": \"https://htt-inc.com/?hsLang=en\",\n      \"siteName\": \"htt-inc.com\",\n      \"reason\": \"Different company (HTT Inc. metal stamping); name mismatch.\"\n    },\n    {\n      \"id\": \"r24\",\n      \"queryId\": \"q3\",\n      \"title\": \"High Quality Investment Casting - Wisconsin Precision Casting Corporation\",\n      \"url\": \"https://wisconsinprecision.com\",\n      \"siteName\": \"wisconsinprecision.com\",\n      \"reason\": \"Different company (Wisconsin Precision Casting, Lake Geneva/East Troy); name and location mismatch.\"\n    }\n  ]\n}"
+      },
+      {
+        "id": "checks",
+        "kind": "code",
+        "title": "Checks and routing",
+        "summary": "Computed the fixed checks, routing, and readiness. No model call.",
+        "at": "2027-01-02T04:12:49.237945+00:00",
+        "input": "Business: Halstead Precision Metalworks (legal name: Halstead Precision Metalworks, Inc.)\nIndustry: Metal fabrication and machine shops\nEntity type: S-corporation\nYear founded: 1988\nAnnual revenue: $14,200,000\nEmployees: 64\nLocations: 1\n- Location 1: 1420 Velp Avenue, Green Bay, WI 54303; occupancy: Metal fabrication and assembly, one shift; building: Masonry, protected, 1 stories, built 1996, sprinklered, 48,000 sq ft, roof age 7 years; values: building $3,400,000, contents $2,150,000, business income $1,250,000, total $6,800,000\nClaims: received; issue date 2026-12-12; period 2021-12-01 to 2026-11-30; years provided 5; claims reported 2, open 0; total incurred $31,500\nConflicts: 0\nMissing or stale items: 0",
+        "result": "Fixed review checks\n[pass] Application and schedule received: Both documents are in the packet and parsed.\n[pass] Claims history current: Issued Dec 12, 2026, within the 90-day rule.\n[pass] Building details complete: Construction, age, sprinklers, area, and roof age are on file.\n[pass] Form agrees with schedule: Core values match across the application and schedule.\n[pass] Within demo appetite guide: Industry, building, and state are all within the demo guide.\n\nAuthority and routing\nInsured value: $6,800,000\nValue authority: Underwriter (up to $10M)\nRequired authority: Underwriter\nAppetite exception: No\nAppetite status: within\nReadiness: ready\nOpen items: 0\n- None\nConflicts: 0"
+      },
+      {
+        "id": "report",
+        "kind": "llm",
+        "title": "Report",
+        "summary": "Model composed 4 report blocks. It made no decision.",
+        "at": "2027-01-02T04:13:04.034027+00:00",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You prepare a submission report for a human underwriter.\n\nRules:\n- Allowed block types: summary, extracted_facts, business_context, appetite, conflicts, open_items.\n- summary, extracted_facts, business_context, and appetite are always present. Include conflicts only when the application form and schedule disagree. Include open_items only when a missing or stale item is open.\n- The summary block describes the file in plain text. It never grades the file, recommends an outcome, or points to a decision.\n- In the summary, never use these words or their variants: recommend, suggest, approve, decline, quote, refer, decide, decision. Describe routing as requiring the named authority level.\n- Use the supplied facts, checks, routing, open items, conflicts, and research as they are. Do not change them.\n- Never recommend, suggest, approve, decline, quote, or refer. The agent makes no decision.\n- Return only JSON with this shape: { \"blocks\": [ ... ] }. Every block has \"type\". Only the summary block has \"body\" with your summary text. Do not add other fields."
+          },
+          {
+            "role": "user",
+            "content": "Prepare the submission report for a human underwriter from this context. Return only JSON in this shape:\n{\"blocks\": [{\"type\": \"summary\", \"body\": \"...\"}, {\"type\": \"extracted_facts\"}, {\"type\": \"business_context\"}, {\"type\": \"appetite\"}]}\n\nContext:\n{\n  \"submission\": {\n    \"reference\": \"TAR-2026-0124\",\n    \"received_at\": \"2026-12-30T09:12:00-06:00\",\n    \"broker\": \"Allison Voss, Voss & Kettering Risk Advisors\",\n    \"subject\": \"New submission: Halstead Precision Metalworks, Green Bay WI\"\n  },\n  \"extracted_facts\": {\n    \"business\": {\n      \"business_name\": \"Halstead Precision Metalworks\",\n      \"legal_name\": \"Halstead Precision Metalworks, Inc.\",\n      \"industry\": \"Metal fabrication and machine shops\",\n      \"entity_type\": \"S-corporation\",\n      \"year_founded\": 1988,\n      \"annual_revenue\": 14200000,\n      \"employees\": 64,\n      \"operations\": \"Contract machining and light metal fabrication for industrial equipment makers. Cutting, forming, welding, and powder coating happen under one roof. Flammable liquids are limited to small daily quantities kept in rated cabinets.\",\n      \"website\": null,\n      \"phone\": null\n    },\n    \"broker\": {\n      \"name\": \"Allison Voss\",\n      \"firm\": \"Voss & Kettering Risk Advisors\",\n      \"email\": \"avoss@vosskettering.com\",\n      \"phone\": \"(414) 555-0182\"\n    },\n    \"locations\": [\n      {\n        \"label\": \"Location 1\",\n        \"address\": \"1420 Velp Avenue\",\n        \"city\": \"Green Bay\",\n        \"state\": \"WI\",\n        \"zip\": \"54303\",\n        \"occupancy\": \"Metal fabrication and assembly, one shift\",\n        \"building\": {\n          \"construction\": \"Masonry, protected\",\n          \"stories\": 1,\n          \"year_built\": 1996,\n          \"sprinklered\": true,\n          \"area_sq_ft\": 48000,\n          \"roof_age_years\": 7\n        },\n        \"values\": {\n          \"building\": 3400000,\n          \"contents\": 2150000,\n          \"business_income\": 1250000,\n          \"total\": 6800000\n        }\n      }\n    ],\n    \"claims\": {\n      \"received\": true,\n      \"issue_date\": \"2026-12-12\",\n      \"period_start\": \"2021-12-01\",\n      \"period_end\": \"2026-11-30\",\n      \"years_provided\": 5,\n      \"claim_count\": 2,\n      \"open_claims\": 0,\n      \"total_incurred\": 31500,\n      \"items\": [\n        {\n          \"date_of_loss\": \"2023-04-18\",\n          \"cause\": \"Forklift damaged overhead door\",\n          \"status\": \"closed\",\n          \"total_incurred\": 12400\n        },\n        {\n          \"date_of_loss\": \"2025-02-06\",\n          \"cause\": \"Roof leak damaged stored tooling\",\n          \"status\": \"closed\",\n          \"total_incurred\": 19100\n        }\n      ]\n    },\n    \"conflicts\": [],\n    \"missing_items\": []\n  },\n  \"fixed_checks\": [\n    {\n      \"id\": \"packet\",\n      \"label\": \"Application and schedule received\",\n      \"state\": \"pass\",\n      \"detail\": \"Both documents are in the packet and parsed.\"\n    },\n    {\n      \"id\": \"claims\",\n      \"label\": \"Claims history current\",\n      \"state\": \"pass\",\n      \"detail\": \"Issued Dec 12, 2026, within the 90-day rule.\"\n    },\n    {\n      \"id\": \"building\",\n      \"label\": \"Building details complete\",\n      \"state\": \"pass\",\n      \"detail\": \"Construction, age, sprinklers, area, and roof age are on file.\"\n    },\n    {\n      \"id\": \"values\",\n      \"label\": \"Form agrees with schedule\",\n      \"state\": \"pass\",\n      \"detail\": \"Core values match across the application and schedule.\"\n    },\n    {\n      \"id\": \"appetite\",\n      \"label\": \"Within demo appetite guide\",\n      \"state\": \"pass\",\n      \"detail\": \"Industry, building, and state are all within the demo guide.\"\n    }\n  ],\n  \"routing\": {\n    \"insured_value\": 6800000,\n    \"insured_value_display\": \"$6,800,000\",\n    \"value_authority\": \"Underwriter\",\n    \"value_authority_limit\": \"up to $10M\",\n    \"required_authority\": \"Underwriter\",\n    \"required_authority_limit\": \"up to $10M\",\n    \"appetite_exception\": false,\n    \"appetite_status\": \"within\",\n    \"readiness\": \"ready\",\n    \"open_items\": 0\n  },\n  \"open_items\": [],\n  \"conflicts\": [],\n  \"research\": {\n    \"status\": \"no_verified_match\",\n    \"searched_at\": \"2027-01-02T04:12:38.501992+00:00\",\n    \"provider\": \"TinyFish Search API\",\n    \"summary\": \"None of the 24 search results matched both the business name Halstead Precision Metalworks and a Green Bay, WI or 1420 Velp Avenue anchor. Results were either unrelated companies, directory or government pages, or name-only near matches such as Halstead Machine and a Halstead Precision demo page with no Wisconsin location.\",\n    \"queries\": [\n      {\n        \"id\": \"q1\",\n        \"query\": \"Halstead Precision Metalworks Green Bay WI\",\n        \"note\": \"No verified match. 8 results rejected.\"\n      },\n      {\n        \"id\": \"q2\",\n        \"query\": \"1420 Velp Avenue Green Bay WI 54303\",\n        \"note\": \"No verified match. 8 results rejected.\"\n      },\n      {\n        \"id\": \"q3\",\n        \"query\": \"Halstead Precision Metalworks Inc Wisconsin\",\n        \"note\": \"No verified match. 8 results rejected.\"\n      }\n    ],\n    \"findings\": [],\n    \"rejected\": [\n      {\n        \"id\": \"r1\",\n        \"query_id\": \"q1\",\n        \"title\": \"Wisconsin Manufacturing | Precision Shops & Metal Fabrication\",\n        \"url\": \"https://mfgbase.com/locations/wisconsin\",\n        \"site_name\": \"mfgbase.com\",\n        \"reason\": \"Directory/category listing of Wisconsin shops; no mention of the business name.\"\n      },\n      {\n        \"id\": \"r2\",\n        \"query_id\": \"q1\",\n        \"title\": \"About - American Alloy\",\n        \"url\": \"https://american-alloy.com/about\",\n        \"site_name\": \"american-alloy.com\",\n        \"reason\": \"Different company (American Alloy/Badger Sheet Metal Works); name does not match.\"\n      },\n      {\n        \"id\": \"r3\",\n        \"query_id\": \"q1\",\n        \"title\": \"Created Date Docket Number Case Name Inspection City ...\",\n        \"url\": \"https://www.oshrc.gov/wp-content/uploads/New_Case_listing_01012023-06302023.pdf\",\n        \"site_name\": \"www.oshrc.gov\",\n        \"reason\": \"Government case-listing PDF; no business name match.\"\n      },\n      {\n        \"id\": \"r4\",\n        \"query_id\": \"q1\",\n        \"title\": \"REGISTERED CONTRACTORS (As of Feb 10 2025 )\",\n        \"url\": \"https://www.putnamcountyny.gov/images/Departments/Consumer_Affairs/PDF_Documents/CONTRACTOR%20LIST%20AS%20OF%20FEB%2010%202025.pdf\",\n        \"site_name\": \"www.putnamcountyny.gov\",\n        \"reason\": \"Putnam County, NY contractor list; unrelated to the business or location.\"\n      },\n      {\n        \"id\": \"r5\",\n        \"query_id\": \"q1\",\n        \"title\": \"Titletown Manufacturing \\u2013 Custom Parts on Time and on Budget\",\n        \"url\": \"https://titletownmfg.com\",\n        \"site_name\": \"titletownmfg.com\",\n        \"reason\": \"Different business (Titletown Manufacturing LLC); Green Bay location only.\"\n      },\n      {\n        \"id\": \"r6\",\n        \"query_id\": \"q1\",\n        \"title\": \"Halstead Machine\",\n        \"url\": \"https://halsteadmachine.com/\",\n        \"site_name\": \"halsteadmachine.com\",\n        \"reason\": \"Shares only the word 'Halstead'; no Green Bay, WI or address anchor.\"\n      },\n      {\n        \"id\": \"r7\",\n        \"query_id\": \"q1\",\n        \"title\": \"Bay Metal Works, Inc.\",\n        \"url\": \"https://industrynet.com/listing/3918366/bay-metal-works-inc\",\n        \"site_name\": \"industrynet.com\",\n        \"reason\": \"Different business (Bay Metal Works); name mismatch.\"\n      },\n      {\n        \"id\": \"r8\",\n        \"query_id\": \"q1\",\n        \"title\": \"Precision Metal Stamping Green Bay | Metal Stamping Dies Green Bay | Metal Stamping Green Bay | Stamping Green Bay\",\n        \"url\": \"https://inntech.us/Wisconsin/precision-metal-stamping-green-bay-wi.html\",\n        \"site_name\": \"inntech.us\",\n        \"reason\": \"Different company (Innovative Technologies Corp); Green Bay keyword page only.\"\n      },\n      {\n        \"id\": \"r9\",\n        \"query_id\": \"q2\",\n        \"title\": \"Velp Avenue | Green Bay, WI\",\n        \"url\": \"https://greenbaywi.gov/596/Velp-Avenue\",\n        \"site_name\": \"greenbaywi.gov\",\n        \"reason\": \"City of Green Bay page about Velp Avenue; not a business listing.\"\n      },\n      {\n        \"id\": \"r10\",\n        \"query_id\": \"q2\",\n        \"title\": \"Velp Ave, Green Bay, Wisconsin\",\n        \"url\": \"https://www.mapquest.com/us/wisconsin/green-bay/54303/velp-ave-44.56344,-88.07456\",\n        \"site_name\": \"www.mapquest.com\",\n        \"reason\": \"MapQuest street page for Velp Ave; no business name.\"\n      },\n      {\n        \"id\": \"r11\",\n        \"query_id\": \"q2\",\n        \"title\": \"Auto Repair in Green Bay, WI | Quality Auto Repair Inc.\",\n        \"url\": \"https://qualityautorepairinc.com\",\n        \"site_name\": \"qualityautorepairinc.com\",\n        \"reason\": \"Different business at nearby 1400 Velp Avenue (auto repair).\"\n      },\n      {\n        \"id\": \"r12\",\n        \"query_id\": \"q2\",\n        \"title\": \"Carole Anne Lietzow Obituary May 12, 2024\",\n        \"url\": \"https://www.blaneyfuneralhome.com/obituaries/carole-lietzow\",\n        \"site_name\": \"www.blaneyfuneralhome.com\",\n        \"reason\": \"Obituary page referencing 1420 Division Street; not the business or address.\"\n      },\n      {\n        \"id\": \"r13\",\n        \"query_id\": \"q2\",\n        \"title\": \"Hurckman Heating & Cooling, About Us - Green Bay, WI 54303 - Carrier\",\n        \"url\": \"https://hurckmanheating.com/about-us\",\n        \"site_name\": \"hurckmanheating.com\",\n        \"reason\": \"Different business at nearby 1428 Velp Ave (HVAC company).\"\n      },\n      {\n        \"id\": \"r14\",\n        \"query_id\": \"q2\",\n        \"title\": \"U.S. Bankruptcy Court for the Eastern District of Wisconsin\",\n        \"url\": \"https://www.wieb.uscourts.gov/sites/default/files/chambers/gmh/Hypervibe%20195.pdf\",\n        \"site_name\": \"www.wieb.uscourts.gov\",\n        \"reason\": \"Bankruptcy court document; no business name match.\"\n      },\n      {\n        \"id\": \"r15\",\n        \"query_id\": \"q2\",\n        \"title\": \"Moving near Ashwaubenon, WI - Google Maps\",\n        \"url\": \"https://www.google.com/maps/search/moving+truck+rental+locations+Ashwaubenon,+WI/\",\n        \"site_name\": \"www.google.com\",\n        \"reason\": \"Google Maps moving-truck search; no business name.\"\n      },\n      {\n        \"id\": \"r16\",\n        \"query_id\": \"q2\",\n        \"title\": \"AmericInn by Wyndham Green Bay West\",\n        \"url\": \"https://www.wyndhamhotels.com/americinn/green-bay-wisconsin/americinn-lodge-and-suites-green-bay-west\",\n        \"site_name\": \"www.wyndhamhotels.com\",\n        \"reason\": \"Hotel listing; unrelated to the business.\"\n      },\n      {\n        \"id\": \"r17\",\n        \"query_id\": \"q3\",\n        \"title\": \"WI Corporate Records Search: Name Availability Search\",\n        \"url\": \"https://apps.dfi.wi.gov/apps/corpsearch/nameAvailability.aspx\",\n        \"site_name\": \"apps.dfi.wi.gov\",\n        \"reason\": \"State name-availability search page; no business record shown.\"\n      },\n      {\n        \"id\": \"r18\",\n        \"query_id\": \"q3\",\n        \"title\": \"Halstead Precision \\u2014 CNC Machining, Prototypes & Production\",\n        \"url\": \"https://mglocalweb.com/demo/machine-shop\",\n        \"site_name\": \"mglocalweb.com\",\n        \"reason\": \"Demo/template page titled 'Halstead Precision' with no city, state, address, phone, or domain anchor.\"\n      },\n      {\n        \"id\": \"r19\",\n        \"query_id\": \"q3\",\n        \"title\": \"Precision Metalworks Inc.\",\n        \"url\": \"https://www.precision-metalworks.com/\",\n        \"site_name\": \"www.precision-metalworks.com\",\n        \"reason\": \"Different company (Precision Metalworks Inc.); shares only a generic word.\"\n      },\n      {\n        \"id\": \"r20\",\n        \"query_id\": \"q3\",\n        \"title\": \"About New Tech Metals: Veteran-Owned Precision Fabrication\",\n        \"url\": \"https://ntmetals.com/about\",\n        \"site_name\": \"ntmetals.com\",\n        \"reason\": \"Different company (New Tech Metals); name and location mismatch.\"\n      },\n      {\n        \"id\": \"r21\",\n        \"query_id\": \"q3\",\n        \"title\": \"Halbach Welding & Machine - Malone\",\n        \"url\": \"https://www.mapquest.com/us/wisconsin/halbach-welding-machine-6840948\",\n        \"site_name\": \"www.mapquest.com\",\n        \"reason\": \"Similar name (Halbach Welding & Machine) in Malone, WI; not the business.\"\n      },\n      {\n        \"id\": \"r22\",\n        \"query_id\": \"q3\",\n        \"title\": \"Industries : Halstead Machine\",\n        \"url\": \"https://halsteadmachine.com/industries\",\n        \"site_name\": \"halsteadmachine.com\",\n        \"reason\": \"Shares only the word 'Halstead'; no Green Bay, WI or address anchor.\"\n      },\n      {\n        \"id\": \"r23\",\n        \"query_id\": \"q3\",\n        \"title\": \"Expert Precision Metal Stamping for Wisconsin and Beyond - HTT Inc.\",\n        \"url\": \"https://htt-inc.com/?hsLang=en\",\n        \"site_name\": \"htt-inc.com\",\n        \"reason\": \"Different company (HTT Inc. metal stamping); name mismatch.\"\n      },\n      {\n        \"id\": \"r24\",\n        \"query_id\": \"q3\",\n        \"title\": \"High Quality Investment Casting - Wisconsin Precision Casting Corporation\",\n        \"url\": \"https://wisconsinprecision.com\",\n        \"site_name\": \"wisconsinprecision.com\",\n        \"reason\": \"Different company (Wisconsin Precision Casting, Lake Geneva/East Troy); name and location mismatch.\"\n      }\n    ]\n  },\n  \"allowed_block_types\": [\n    \"summary\",\n    \"extracted_facts\",\n    \"business_context\",\n    \"appetite\",\n    \"conflicts\",\n    \"open_items\"\n  ],\n  \"block_contract\": {\n    \"summary\": \"Always present. Plain-text description of the file. No decision wording.\",\n    \"extracted_facts\": \"Always present.\",\n    \"business_context\": \"Always present.\",\n    \"appetite\": \"Always present.\",\n    \"conflicts\": \"Present only when conflicts exist.\",\n    \"open_items\": \"Present only when missing or stale items are open.\"\n  }\n}"
+          }
+        ],
+        "rawOutput": "{\"blocks\":[{\"type\":\"summary\",\"body\":\"Submission TAR-2026-0124 for Halstead Precision Metalworks, Inc. was received on 2026-12-30 from Allison Voss of Voss & Kettering Risk Advisors. The insured is an S-corporation founded in 1988 in metal fabrication and machine shops, with annual revenue of $14,200,000 and 64 employees. Operations are contract machining and light metal fabrication, with cutting, forming, welding, and powder coating at one location: 1420 Velp Avenue, Green Bay, WI 54303. The building is masonry, protected, one story, built in 1996, sprinklered, 48,000 sq ft, with roof age 7 years. Schedule values are building $3,400,000, contents $2,150,000, business income $1,250,000, and total $6,800,000. The packet includes an application and schedule, both parsed. Fixed checks pass for packet receipt, current claims history issued 2026-12-12 covering 2021-12-01 to 2026-11-30 with five years provided, two closed claims totaling $31,500 (forklift overhead door damage $12,400 in 2023; roof leak stored tooling $19,100 in 2025), complete building details, form and schedule agreement on core values, and within the demo appetite guide. No conflicts and no open items are recorded. Routing records insured value of $6,800,000, readiness as ready, value authority and required authority as Underwriter with limits up to $10M, no appetite exception, and appetite status within. External research searched at 2027-01-02T04:12:38.501992+00:00 via TinyFish Search API returned no verified match across 24 rejected results and no findings; results did not match both the business name and the Green Bay, WI or 1420 Velp Avenue anchor.\"},{\"type\":\"extracted_facts\"},{\"type\":\"business_context\"},{\"type\":\"appetite\"}]}",
+        "result": "Validated blocks: summary, extracted_facts, business_context, appetite\n\nSummary:\nSubmission TAR-2026-0124 for Halstead Precision Metalworks, Inc. was received on 2026-12-30 from Allison Voss of Voss & Kettering Risk Advisors. The insured is an S-corporation founded in 1988 in metal fabrication and machine shops, with annual revenue of $14,200,000 and 64 employees. Operations are contract machining and light metal fabrication, with cutting, forming, welding, and powder coating at one location: 1420 Velp Avenue, Green Bay, WI 54303. The building is masonry, protected, one story, built in 1996, sprinklered, 48,000 sq ft, with roof age 7 years. Schedule values are building $3,400,000, contents $2,150,000, business income $1,250,000, and total $6,800,000. The packet includes an application and schedule, both parsed. Fixed checks pass for packet receipt, current claims history issued 2026-12-12 covering 2021-12-01 to 2026-11-30 with five years provided, two closed claims totaling $31,500 (forklift overhead door damage $12,400 in 2023; roof leak stored tooling $19,100 in 2025), complete building details, form and schedule agreement on core values, and within the demo appetite guide. No conflicts and no open items are recorded. Routing records insured value of $6,800,000, readiness as ready, value authority and required authority as Underwriter with limits up to $10M, no appetite exception, and appetite status within. External research searched at 2027-01-02T04:12:38.501992+00:00 via TinyFish Search API returned no verified match across 24 rejected results and no findings; results did not match both the business name and the Green Bay, WI or 1420 Velp Avenue anchor."
+      }
+    ]
+  }
+}

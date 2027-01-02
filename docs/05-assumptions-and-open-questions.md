@@ -31,6 +31,26 @@
 | Audit asks what information Tarnfield had and why it decided | Confirmed by Dana |
 | No formal client definition of decision-ready exists | Confirmed by Dana |
 
+## Owner decisions for this build
+
+These come from the project owner, not from Dana, and override earlier working notes where they differ:
+
+- Backend framework: Python FastAPI with LangGraph for the five-step pipeline.
+- LLM provider: OpenCode models with `deepseek-v4.1-flash-free` as primary. Paid `deepseek-v4.1-flash` through OpenCode Go is allowed only on quota or availability failures, once per LLM call, never for schema validation retries.
+- Document processing: pypdf and openpyxl text parsing only. No OCR. Scanned PDFs without a text layer are marked missing with a note.
+- Live business research: TinyFish Search API. Public web results only, with deterministic verification in Python.
+- Backend mock intake uses two demo fixture packets, `TAR-2026-0124` (Halstead Precision Metalworks) and `TAR-2026-0125` (Sable Palm Marine Supply). The queue pane has a Receive demo submission control that runs the live pipeline for either packet. The frontend dev console overlays the latest saved trial per submission when the backend is reachable, and its dev Agent trace drawer shows the real trial trace. The other six files remain browser demo data.
+- Every backend run is saved as a repository trial under `backend/trials/` with a full trace when available. Secrets stay in the untracked `backend/.env`.
+- Two deterministic visuals are built in the console: the Authority path above the preparation report and the exposure bar inside Overview for each location. Both are computed from validated facts and rules; the model does not draw them. A read-only "Ask AI about this file" drawer is built: it answers from the current file's structured context, cites allowlisted sections, and can show those two visuals when the underwriter asks. It cannot change facts, rerun checks, or record or suggest a decision.
+- The agent must not decline, approve, recommend, or make decisions. It prepares information only.
+- Output: hybrid dynamic report. The agent composes report blocks from a fixed block set, a few control facts stay deterministic in code, and the human decision and audit interface is fixed.
+- Business research: live public web research for each business, with a verification rule and a separate business context block.
+- When live research finds no verified match for a fictional demo business: show no-match plus the search log and rejected near matches.
+- Frontend stack: React 19, TypeScript, Vite, Tailwind CSS v4, Radix primitives, React Router, TanStack Query, React Hook Form, Zod, Motion, Phosphor icons, self-hosted Geist fonts, pnpm, Vitest.
+- Dev-only agent trace: a top bar toggle on submission pages opens a right-side drawer with the five agent steps, prompts, tool calls, raw outputs, and parsed results. The demo shows a saved reconstruction labelled "Saved demo trace, not a live model run", and the trace is compiled out of production builds. No production observability is needed.
+
+See [Report and research design](06-report-and-research-design.md) for the report and research contract and [Dev agent trace](07-dev-agent-trace.md) for the trace design.
+
 ## Working assumptions proposed by us
 
 These assumptions are not confirmed client facts. They should be repeated in the final README.
@@ -45,9 +65,9 @@ These assumptions are not confirmed client facts. They should be repeated in the
 8. **Policy API shape:** The demo policy connector will model create and read operations for account, submission, and decision records. Exact real endpoints and fields are unknown.
 9. **Shared folder shape:** The demo will model appetite guides and underwriting notes as searchable documents with titles, dates, and source references.
 10. **Microsoft 365 shape:** The demo inbox will model broker emails, threads, senders, timestamps, and attachments. No real mailbox access is assumed.
-11. **Human authority:** The agent recommends only. An underwriter, or a higher authority after referral, makes the final decision.
+11. **Human authority:** The agent prepares information only and never recommends or records a decision. An underwriter, or a higher authority after referral, makes the final decision.
 12. **Authority ladder:** Quote authority follows insured value. An underwriter can quote up to $10 million, a senior can quote above $10 million up to $50 million, and the Chief Underwriting Officer handles above $50 million. Appetite exceptions are always referred regardless of value.
-13. **Decision-ready definition:** A submission is decision-ready when the core packet is present and readable, building details are present, form and schedule values agree or conflicts are flagged, missing or stale items have a specific broker request, appetite checks and authority routing are complete, and the underwriter can see the information used, recommendation, reasons, and sources. This is our working definition because Dana has no formal one.
+13. **Decision-ready definition:** A submission is decision-ready when the core packet is present and readable, building details are present, form and schedule values agree or conflicts are flagged, missing or stale items have a specific broker request, appetite checks and authority routing are complete, and the underwriter can see the information used, preparation report, open items, business context, and sources. This is our working definition because Dana has no formal one.
 14. **Conflict handling:** When the application form and schedule disagree, do not silently choose one value. Flag the conflict, show both values and their sources, and ask the broker to confirm.
 15. **Decline and referral authority:** The $10 million and $50 million limits are confirmed for quoting. For the demo, declines and referrals follow the same authority ladder unless a higher referral is required by an appetite exception.
 16. **Audit snapshot:** The audit record stores the information available at the time of decision and the decision reason. Later corrections are added as new versions and do not overwrite what was known earlier.
@@ -81,4 +101,4 @@ Dana asked what we would assume and how we propose connecting to their systems. 
 - Assume Microsoft 365 provides the shared inbox and broker email threads and connect through a replaceable inbox connector.
 - Assume appetite guides and underwriting notes remain documents in shared folders and connect through a replaceable document connector.
 - Use mock versions of these connectors for the challenge, with the same visible behaviour expected from real connections.
-- Write the agent recommendation, human decision, and audit trail back as structured records so the work remains visible alongside the existing policy system.
+- Write the agent preparation report, human decision, and audit trail back as structured records so the work remains visible alongside the existing policy system.

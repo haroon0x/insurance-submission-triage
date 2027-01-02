@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/geist-mono@6.0.2'
+  - '@fontsource-variable/geist@6.0.2'
+  - framer-motion@15.0.4
+  - motion-dom@15.0.4
+  - motion-utils@15.0.4
+  - motion@15.0.4
